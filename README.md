@@ -1,76 +1,102 @@
 # looping-llm
 
-A small, controlled testbed for comparing **looping / recurrence philosophies** in language
-models, built on top of a faithful re-implementation of the GPT-style decoder from
-[FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch).
+A small, probe-instrumented testbed for comparing **looping / recurrence philosophies** in language
+models — and for asking *when a learned iterative computer can know it is done*. Everything is tiny
+(n_embed 128–256, weight-tied cores, ~0.5–1.2M params), runs on Apple MPS or a briefly-rented GPU
+(local runs are free on MPS; total paid compute to date ≈ $10 of GPU rental; ledger in `COSTS.md`). The point is
+**mechanism, not magnitude**: controlled demonstrations with ground-truth intermediates, graded
+honestly, never frontier-scale claims.
 
-The point is **science, not SOTA**. Everything is tiny (n_embed 128–256, 1–2 core blocks) and
-runs on Apple MPS or a cheap rented GPU. Total compute budget: **< $100** (see `COSTS.md`).
+## Headline result — the halting law
 
-## The unifying idea
+> **Learned self-termination generalizes to unseen depth iff the trained operator's own dynamics park
+> the *decoded* state in a *persistent* terminal.** Persistence must be taught to the state, read from
+> the decode, and cannot be bought by input encodings, gate features, or latent-geometry criteria.
 
-The reference model stacks `N_BLOCKS` *distinct* transformer blocks once. Every looping
-philosophy below is, instead, a **loop around one shared `CoreBlock`**:
+The evidence chain (each claim tagged by strength in `docs/WRITEUP.md`, which carries per-finding
+caveats and the frontier framing):
 
-```
-h_{t+1} = CoreBlock(h_t, x_inject)      # x_inject = embedded input, re-injected each step
-```
+| Step | Finding | Evidence |
+|---|---|---|
+| The wall | every learned halting rule fails at unseen iteration depth while the re-applied operator extrapolates (oracle ≈1.0) | multi-task, multi-seed (`results/definitive/`, `generalize/`) |
+| The dichotomy | the same parameter-free convergence rule is ~0.85–0.94 OOD on absorbing tasks, chance on count-defined ones | `halt_dichotomy/`, `sink/` |
+| Causal proof | flipping ONLY whether the target absorbs flips halting 0.09 → 0.94 OOD (chains identical up to the answer) | `absorb_toggle/` |
+| Mechanism | count-defined leaves a knife-edge answer ([1.0, 0, 0…]); absorbing leaves a slow-decay attractor ([1.0, .96, .74…]); the wall survives a fully-crystallized operator | `halt_mechanism/` |
+| Persistence, not detectability | a marked-but-transient terminal (content-detectable, non-absorbing) defeats *every* stop rule tried | `predicate/` (negative) |
+| Quotient, not latent | no answer state is latent-contractive (ρ>1 everywhere); the attractor lives in the argmax decision region — invisible to SIR and Jacobians alike | `spectral/`, `halt_geometry/` (nulls) |
+| Dynamics, not representation | extrapolation-safe depth codes (unary, in-state thermometer) still fail — SGD learns the in-band lookup; only trajectory-taught countdown-to-absorption works (= `until_sink` in disguise) | `countdown/` (negative) |
+| Scale inversion | at 7B-with-CoT the dichotomy inverts: tape-counting is perfect to d=24, execution fidelity becomes the wall, and content-detection turns execution-bound; visible terminals invite unfaithful shortcut CoT | `scale_tier2_cot.json`, `scale_tier2b_rho.json` |
 
-| Variant | Loops over | Halting | Backward | Stresses |
-|---|---|---|---|---|
-| **vanilla** (baseline) | nothing — N stacked distinct blocks | — | standard | depth-from-params reference |
-| **recurrent-depth** | latent state (weight-tied block) | learned gate (ACT / PonderNet) | BPTT / truncated | halting collapse, iteration-count generalization |
-| **deq** | latent state until `h*=f(h*,x)` | implicit (solver convergence) | Jacobian-free / implicit | convergence/stability, O(1) memory |
-| **refine** | the *output* sequence | fixed `R` (optional learned stop) | standard | global revision vs. autoregression |
-| **cot** | generation (scratchpad tokens) | EOS token | standard | observable serial compute; vs/× latent loops |
+The scale tiers (Huginn-3.5B capability floor; Qwen2.5-7B CoT inversion; specs for the untested tier)
+are in `docs/SCALE_PLAN.md`. The one-line synthesis across media: **the easy stopping criterion is the
+one the computational medium provides natively** — latent dynamics give attractor-detection but no
+counter; a visible tape gives counting but makes content-detection contingent on execution.
 
-Matched parameter budget across variants → we measure **depth-vs-params**, not params-vs-params.
+## Other findings that survive review
 
-## Science questions
+- **The loop's win is the per-step signal, not the architecture** — answer-only loops wall like vanilla;
+  one intermediate anchor + endpoint suffices and ~25% label noise is tolerated (D2 + dose-response).
+- **Input re-injection, not weight-tying, is the active ingredient** (1D and 2D maze agree).
+- **A latent register and a CoT token are interchangeable down to ~log₂(S) bits** (bandwidth crossover;
+  carry ~1–2 dims tighter than decode).
+- **The decoded partial is causally load-bearing** (interchange-patching steers to the exact
+  continuation), degrading under forced superposition — a bound on probe-based monitoring.
+- **Over-iteration is finite-horizon drift, not a recoverable cycle** — "read at max depth" is unsafe.
 
-1. **Which looping architecture is strongest** on depth-bound reasoning?
-2. **CoT vs. looping** — and do they *combine* (latent loops between scratchpad tokens)?
-3. **Avoiding halting collapse** (the gate degenerating to always- or never-loop).
-4. **Credit assignment** through the loop (full BPTT vs. truncated vs. implicit/phantom grad).
-5. **How the latent space changes across loops** (logit-lens / probing the latent trajectory).
+`docs/WRITEUP.md` is the source of truth (every finding: structural claim / at-scale prediction /
+what-it-cannot-say, graded candidate-mechanism → suggestive → speculative). `docs/FINDINGS.md` holds the
+earlier five-question study; `docs/EXPERIMENTS.md` the experiment portfolio; `docs/DESIGN.md` the
+testbed design and the hard-won "make a tiny loop learn at all" recipe.
 
-## Testbed
+## The testbed
 
-Synthetic **depth-bound** tasks where required *sequential* computation scales with a per-example
-difficulty knob, so a 1-pass shallow model fails but a looped one succeeds — and we can train on
-difficulty ≤ N and test at 2N to measure iteration-count generalization. (Exact task suite finalized
-from the grounding pass; see `docs/DESIGN.md`.)
+Every philosophy is a loop around one shared `CoreBlock` (`h_{t+1} = CoreBlock(h_t, x_inject)`), at
+matched parameter budget, on synthetic depth-bound tasks with ground-truth intermediate states (so
+probes read the latent trajectory against known partials):
+
+| Variant (`src/loops/`) | Loops over | Halting |
+|---|---|---|
+| vanilla (baseline) | nothing — N distinct blocks | — |
+| recurrent-depth | latent state (weight-tied) | PonderNet/ACT gate, deep/halt-sup, content/convergence reads |
+| deq | latent state to fixed point | solver convergence |
+| refine | the output sequence | fixed R passes |
+| cot | scratchpad tokens | answer/EOS |
+
+Tasks (`src/tasks/`): single-cycle k-hop permutation (+ absorbing / unary / dual-track / delayed-recall /
+predicate-target variants), parity, S5 composition, until_sink, kv-recall, 2D maze.
 
 ## Layout
 
 ```
-src/models/   base architecture: mlp, attention, transformer_block (the CoreBlock), base_transformer
-src/loops/    the looping controllers (one per philosophy), all wrapping a shared CoreBlock
-src/tasks/    synthetic depth-bound task generators
-src/train/    training loop, optimizer, schedules
-src/eval/     metrics + comparison harness
-src/probes/   latent-trajectory interpretability probes
-configs/      model + experiment configs
-scripts/      entrypoints (train / sweep / compare)
-experiments/  experiment definitions
-results/      outputs, tables, figures
-docs/         DESIGN.md (synthesized spec) + notes
+src/models|loops|tasks|train|eval|probes/   architecture, loop controllers, tasks, harness, probes
+configs/  experiments/                      model + experiment configs
+scripts/                                    34 experiment entrypoints (exp_*.py)
+scripts/scale/                              GPU-box probes (Huginn, Qwen CoT dichotomy)
+results/                                    one dir of JSONs per experiment
+docs/                                       WRITEUP (source of truth), FINDINGS, EXPERIMENTS, DESIGN, SCALE_PLAN
+.claude/skills/converge/                    the halting law, as an agent-loop discipline
 ```
+
+## Reproduce
+
+```bash
+pip install -r requirements.txt                       # torch (MPS is fine), numpy, sklearn, matplotlib
+python scripts/exp_absorb_toggle.py                   # the causal flip (0.09 -> 0.94)
+python scripts/exp_halt_mechanism.py                  # knife-edge vs attractor + halt-statistic bake-off
+python scripts/exp_generalize.py                      # operator/control dissociation, periodicity-free
+```
+
+Experiments are env-parameterized (see each script's docstring), resumable, and save incrementally.
 
 ## Status
 
-- [x] Scaffold + base architecture (`src/models/`)
-- [x] DESIGN.md (+ §5 validated design decisions)
-- [x] Synthetic task suite (single-cycle k-hop permutation; induction-head encoding)
-- [x] Loop controllers: recurrent-depth (ACT + PonderNet + deep/halt-sup + trunc-BPTT), DEQ, refine, CoT
-- [x] Comparison harness + latent probes + plots
-- [x] Full 6-way comparison → `results/main/` (Q1, Q2, Q5)
-- [x] Q3 halting sweep → `results/halting/`; Q4 credit assignment → `results/credit/`
-- [x] Findings written up → `docs/FINDINGS.md` (all 5 questions answered)
-- [ ] Optional: larger-S clean iteration-generalization test (remove S=8 periodicity confound)
-- [ ] Optional: CoT × latent-loop (Coconut) combination for Q2
-- [ ] Optional: targeted GPU sweeps / multi-seed (within budget)
+- [x] Five-question study (architectures, CoT×loop, halting collapse, credit assignment, latent probes)
+- [x] Halting campaign: dichotomy → causal toggle → mechanism → three sharpening negatives → the law
+- [x] Scale tiers 1–2 (Huginn floor; 7B CoT inversion); Tier 3 specced, gated (`docs/SCALE_PLAN.md`)
+- [ ] Scope-wideners (composition/weakest-link, halt-as-verifier, diversity, anytime profiles)
+- [ ] External review pass; narrative restructure around the law ("Knowing When You're Done")
 
-**Key result:** latent recurrent-depth matches CoT accuracy at ~40% params with adaptive ~k-step
-silent compute; its latent provably does genuine iterated computation (probe reads s_t at step t,
-acc 1.0). See `docs/FINDINGS.md` for all five questions + the hard-won "how to make it learn" recipe.
+---
+
+*This README was revised to a fixed point under its own law (see `.claude/skills/converge/`): a
+declared artifact-level rubric, iterated until an evaluation pass requested zero changes.*
