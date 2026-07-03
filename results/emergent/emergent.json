@@ -1,0 +1,182 @@
+{
+  "haltsup": {
+    "per_seed_tau": [
+      0.5,
+      0.5
+    ],
+    "avg": {
+      "1": {
+        "oracle": 1.0,
+        "learned": 1.0,
+        "learned_step": 1.0,
+        "conf": 1.0,
+        "conf_step": 1.0
+      },
+      "2": {
+        "oracle": 1.0,
+        "learned": 1.0,
+        "learned_step": 2.0,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "3": {
+        "oracle": 1.0,
+        "learned": 1.0,
+        "learned_step": 3.0,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "4": {
+        "oracle": 1.0,
+        "learned": 1.0,
+        "learned_step": 4.0,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "5": {
+        "oracle": 1.0,
+        "learned": 1.0,
+        "learned_step": 5.0,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "6": {
+        "oracle": 1.0,
+        "learned": 1.0,
+        "learned_step": 6.0,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "7": {
+        "oracle": 1.0,
+        "learned": 0.0,
+        "learned_step": 4.055,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "8": {
+        "oracle": 0.996,
+        "learned": 0.0,
+        "learned_step": 4.585,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "9": {
+        "oracle": 0.958,
+        "learned": 0.0,
+        "learned_step": 4.275,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "10": {
+        "oracle": 0.827,
+        "learned": 0.0,
+        "learned_step": 4.42,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "11": {
+        "oracle": 0.591,
+        "learned": 0.0,
+        "learned_step": 4.925,
+        "conf": 0.0,
+        "conf_step": 1.0
+      }
+    },
+    "unseen_mean": {
+      "oracle": 0.874,
+      "learned": 0.0,
+      "conf": 0.0
+    }
+  },
+  "emergent": {
+    "per_seed_tau": [
+      0.9,
+      0.5
+    ],
+    "avg": {
+      "1": {
+        "oracle": 1.0,
+        "learned": 1.0,
+        "learned_step": 1.245,
+        "conf": 1.0,
+        "conf_step": 1.0
+      },
+      "2": {
+        "oracle": 1.0,
+        "learned": 1.0,
+        "learned_step": 2.545,
+        "conf": 0.001,
+        "conf_step": 1.0
+      },
+      "3": {
+        "oracle": 0.998,
+        "learned": 0.999,
+        "learned_step": 3.555,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "4": {
+        "oracle": 0.996,
+        "learned": 0.996,
+        "learned_step": 4.445,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "5": {
+        "oracle": 0.994,
+        "learned": 0.994,
+        "learned_step": 5.39,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "6": {
+        "oracle": 0.991,
+        "learned": 0.59,
+        "learned_step": 5.635,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "7": {
+        "oracle": 0.032,
+        "learned": 0.001,
+        "learned_step": 4.495,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "8": {
+        "oracle": 0.005,
+        "learned": 0.001,
+        "learned_step": 4.475,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "9": {
+        "oracle": 0.001,
+        "learned": 0.001,
+        "learned_step": 4.465,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "10": {
+        "oracle": 0.004,
+        "learned": 0.0,
+        "learned_step": 4.505,
+        "conf": 0.0,
+        "conf_step": 1.0
+      },
+      "11": {
+        "oracle": 0.002,
+        "learned": 0.001,
+        "learned_step": 4.485,
+        "conf": 0.0,
+        "conf_step": 1.0
+      }
+    },
+    "unseen_mean": {
+      "oracle": 0.009,
+      "learned": 0.001,
+      "conf": 0.0
+    }
+  }
+}

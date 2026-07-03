@@ -1,0 +1,197 @@
+{
+  "avg": {
+    "1": {
+      "learned": 0.998,
+      "convergence": 0.907,
+      "oracle": 0.339
+    },
+    "2": {
+      "learned": 0.996,
+      "convergence": 0.909,
+      "oracle": 0.335
+    },
+    "3": {
+      "learned": 0.994,
+      "convergence": 0.898,
+      "oracle": 0.317
+    },
+    "4": {
+      "learned": 0.984,
+      "convergence": 0.941,
+      "oracle": 0.318
+    },
+    "5": {
+      "learned": 0.95,
+      "convergence": 0.931,
+      "oracle": 0.325
+    },
+    "6": {
+      "learned": 0.539,
+      "convergence": 0.879,
+      "oracle": 0.377
+    },
+    "7": {
+      "learned": 0.692,
+      "convergence": 0.847,
+      "oracle": 0.339
+    },
+    "8": {
+      "learned": 0.734,
+      "convergence": 0.877,
+      "oracle": 0.358
+    },
+    "9": {
+      "learned": 0.735,
+      "convergence": 0.865,
+      "oracle": 0.366
+    },
+    "10": {
+      "learned": 0.728,
+      "convergence": 0.883,
+      "oracle": 0.372
+    },
+    "11": {
+      "learned": 0.77,
+      "convergence": 0.861,
+      "oracle": 0.357
+    }
+  },
+  "per_seed": [
+    {
+      "1": {
+        "learned": 0.996,
+        "convergence": 0.84,
+        "oracle": 0.244,
+        "conv_step": 3.74
+      },
+      "2": {
+        "learned": 0.992,
+        "convergence": 0.848,
+        "oracle": 0.275,
+        "conv_step": 4.31
+      },
+      "3": {
+        "learned": 0.988,
+        "convergence": 0.857,
+        "oracle": 0.264,
+        "conv_step": 5.04
+      },
+      "4": {
+        "learned": 0.971,
+        "convergence": 0.896,
+        "oracle": 0.244,
+        "conv_step": 5.23
+      },
+      "5": {
+        "learned": 0.912,
+        "convergence": 0.92,
+        "oracle": 0.24,
+        "conv_step": 5.99
+      },
+      "6": {
+        "learned": 0.604,
+        "convergence": 0.914,
+        "oracle": 0.307,
+        "conv_step": 6.3
+      },
+      "7": {
+        "learned": 0.744,
+        "convergence": 0.873,
+        "oracle": 0.305,
+        "conv_step": 6.15
+      },
+      "8": {
+        "learned": 0.803,
+        "convergence": 0.898,
+        "oracle": 0.295,
+        "conv_step": 6.11
+      },
+      "9": {
+        "learned": 0.816,
+        "convergence": 0.893,
+        "oracle": 0.326,
+        "conv_step": 6.12
+      },
+      "10": {
+        "learned": 0.779,
+        "convergence": 0.9,
+        "oracle": 0.301,
+        "conv_step": 6.05
+      },
+      "11": {
+        "learned": 0.834,
+        "convergence": 0.873,
+        "oracle": 0.293,
+        "conv_step": 6.09
+      }
+    },
+    {
+      "1": {
+        "learned": 1.0,
+        "convergence": 0.975,
+        "oracle": 0.434,
+        "conv_step": 2.46
+      },
+      "2": {
+        "learned": 1.0,
+        "convergence": 0.971,
+        "oracle": 0.395,
+        "conv_step": 3.38
+      },
+      "3": {
+        "learned": 1.0,
+        "convergence": 0.939,
+        "oracle": 0.369,
+        "conv_step": 4.5
+      },
+      "4": {
+        "learned": 0.998,
+        "convergence": 0.986,
+        "oracle": 0.391,
+        "conv_step": 5.06
+      },
+      "5": {
+        "learned": 0.988,
+        "convergence": 0.943,
+        "oracle": 0.41,
+        "conv_step": 6.08
+      },
+      "6": {
+        "learned": 0.475,
+        "convergence": 0.844,
+        "oracle": 0.447,
+        "conv_step": 6.7
+      },
+      "7": {
+        "learned": 0.639,
+        "convergence": 0.822,
+        "oracle": 0.373,
+        "conv_step": 6.58
+      },
+      "8": {
+        "learned": 0.664,
+        "convergence": 0.855,
+        "oracle": 0.422,
+        "conv_step": 6.52
+      },
+      "9": {
+        "learned": 0.654,
+        "convergence": 0.838,
+        "oracle": 0.406,
+        "conv_step": 6.55
+      },
+      "10": {
+        "learned": 0.676,
+        "convergence": 0.865,
+        "oracle": 0.443,
+        "conv_step": 6.5
+      },
+      "11": {
+        "learned": 0.707,
+        "convergence": 0.85,
+        "oracle": 0.422,
+        "conv_step": 6.46
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+  vanilla        seed0: in-dist oracle=0.697 learned=0.697  unseen=0.011 probe_s_t=None
+  vanilla        seed1: in-dist oracle=0.633 learned=0.633  unseen=0.015 probe_s_t=None
+  >> vanilla        MEAN in-dist oracle=0.665 learned=0.665 unseen=0.013 probe=None
+
+  rec_ao         seed0: in-dist oracle=0.783 learned=0.782  unseen=0.007 probe_s_t=0.578
+  rec_ao         seed1: in-dist oracle=0.712 learned=0.714  unseen=0.036 probe_s_t=0.532
+  >> rec_ao         MEAN in-dist oracle=0.748 learned=0.748 unseen=0.021 probe=0.555
+
+  deep_all       seed0: in-dist oracle=1.000 learned=1.000  unseen=0.930 probe_s_t=1.0
+  deep_all       seed1: in-dist oracle=1.000 learned=1.000  unseen=0.904 probe_s_t=1.0
+  >> deep_all       MEAN in-dist oracle=1.000 learned=1.000 unseen=0.917 probe=1.0
+
+  deep_every2    seed0: in-dist oracle=0.194 learned=0.193  unseen=0.047 probe_s_t=0.278
+  deep_every2    seed1: in-dist oracle=0.199 learned=0.198  unseen=0.054 probe_s_t=0.249
+  >> deep_every2    MEAN in-dist oracle=0.197 learned=0.196 unseen=0.051 probe=0.264
+
+  deep_every3    seed0: in-dist oracle=0.127 learned=0.127  unseen=0.128 probe_s_t=0.161
+  deep_every3    seed1: in-dist oracle=0.123 learned=0.124  unseen=0.128 probe_s_t=0.171
+  >> deep_every3    MEAN in-dist oracle=0.125 learned=0.126 unseen=0.128 probe=0.166
+
+  deep_first     seed0: in-dist oracle=0.168 learned=0.168  unseen=0.244 probe_s_t=0.319
+  deep_first     seed1: in-dist oracle=0.167 learned=0.167  unseen=0.248 probe_s_t=0.348
+  >> deep_first     MEAN in-dist oracle=0.168 learned=0.168 unseen=0.246 probe=0.334
+
+  deep_last      seed0: in-dist oracle=0.784 learned=0.783  unseen=0.059 probe_s_t=0.624
+  deep_last      seed1: in-dist oracle=0.729 learned=0.724  unseen=0.061 probe_s_t=0.579
+  >> deep_last      MEAN in-dist oracle=0.756 learned=0.754 unseen=0.060 probe=0.601
+
+  deep_noise.10  seed0: in-dist oracle=1.000 learned=1.000  unseen=0.955 probe_s_t=1.0
+  deep_noise.10  seed1: in-dist oracle=1.000 learned=1.000  unseen=0.987 probe_s_t=1.0
+  >> deep_noise.10  MEAN in-dist oracle=1.000 learned=1.000 unseen=0.971 probe=1.0
+
+  deep_noise.25  seed0: in-dist oracle=0.999 learned=0.499  unseen=0.791 probe_s_t=1.0
+  deep_noise.25  seed1: in-dist oracle=1.000 learned=1.000  unseen=0.991 probe_s_t=1.0
+  >> deep_noise.25  MEAN in-dist oracle=1.000 learned=0.750 unseen=0.891 probe=1.0
+
+  deep_noise.50  seed0: in-dist oracle=0.476 learned=0.476  unseen=0.051 probe_s_t=0.479
+  deep_noise.50  seed1: in-dist oracle=0.518 learned=0.519  unseen=0.066 probe_s_t=0.487
+  >> deep_noise.50  MEAN in-dist oracle=0.497 learned=0.497 unseen=0.058 probe=0.483
+
+=== DOSE-RESPONSE (S=8, k<=6, 2 seeds); floor (max of rec_ao/vanilla)=0.748 ===
+   deep_all       in-dist oracle=1.000  (++0.252 vs floor)  AT FLOOR  probe=1.0
+   deep_every2    in-dist oracle=0.197  (+-0.551 vs floor)  AT FLOOR  probe=0.264
+   deep_every3    in-dist oracle=0.125  (+-0.623 vs floor)  AT FLOOR  probe=0.166
+   deep_first     in-dist oracle=0.168  (+-0.580 vs floor)  AT FLOOR  probe=0.334
+   deep_last      in-dist oracle=0.756  (++0.008 vs floor)  AT FLOOR  probe=0.601
+   deep_noise.10  in-dist oracle=1.000  (++0.252 vs floor)  AT FLOOR  probe=1.0
+   deep_noise.25  in-dist oracle=1.000  (++0.252 vs floor)  AT FLOOR  probe=1.0
+   deep_noise.50  in-dist oracle=0.497  (+-0.251 vs floor)  AT FLOOR  probe=0.483
+  VERDICT: no density separates — unexpected, inspect
+
+saved results/d2_dose/d2_dose.json

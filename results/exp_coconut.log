@@ -1,0 +1,20 @@
+
+== stride=1,loops=0  params=425K trunk_depth=2 ==
+   acc={3: 1.0, 6: 1.0, 9: 1.0}  tokens={3: 3.0, 6: 6.0, 9: 9.0}  compute={3: 6.0, 6: 12.0, 9: 18.0}
+
+== stride=3,loops=0  params=425K trunk_depth=2 ==
+   acc={3: 1.0, 6: 1.0, 9: 1.0}  tokens={3: 1.0, 6: 2.0, 9: 3.0}  compute={3: 2.0, 6: 4.0, 9: 6.0}
+
+== stride=3,loops=3  params=623K trunk_depth=5 ==
+   acc={3: 1.0, 6: 1.0, 9: 1.0}  tokens={3: 1.0, 6: 2.0, 9: 3.0}  compute={3: 5.0, 6: 10.0, 9: 15.0}
+
+== stride=3,loops=6  params=623K trunk_depth=8 ==
+   acc={3: 0.809, 6: 0.836, 9: 0.908}  tokens={3: 1.0, 6: 2.0, 9: 3.0}  compute={3: 8.0, 6: 16.0, 9: 24.0}
+
+=== reading: does latent compute substitute for emitted tokens? ===
+  stride=1,loops=0   k=9 acc=1.0  tokens=9.0  compute=18.0
+  stride=3,loops=0   k=9 acc=1.0  tokens=3.0  compute=6.0
+  stride=3,loops=3   k=9 acc=1.0  tokens=3.0  compute=15.0
+  stride=3,loops=6   k=9 acc=0.908  tokens=3.0  compute=24.0
+
+saved results/coconut/coconut.json

@@ -1,0 +1,502 @@
+{
+  "meta": {
+    "S": 8,
+    "k_target": 6,
+    "seeds": [
+      0,
+      1
+    ],
+    "steps": 2500,
+    "chance": 0.125
+  },
+  "vanilla": {
+    "agg": {
+      "indist_oracle": 0.665,
+      "indist_learned": 0.665,
+      "unseen_oracle": 0.013,
+      "probe_s_t": null,
+      "params": 1218048
+    },
+    "per_seed": [
+      {
+        "params": 1218048,
+        "indist_oracle": 0.697,
+        "indist_learned": 0.697,
+        "unseen_oracle": 0.011,
+        "probe_s_t": null,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 0.637,
+          "5": 0.264,
+          "6": 0.283,
+          "7": 0.039,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.006
+        }
+      },
+      {
+        "params": 1218048,
+        "indist_oracle": 0.633,
+        "indist_learned": 0.633,
+        "unseen_oracle": 0.015,
+        "probe_s_t": null,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 0.98,
+          "3": 0.695,
+          "4": 0.453,
+          "5": 0.342,
+          "6": 0.328,
+          "7": 0.047,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.012
+        }
+      }
+    ]
+  },
+  "rec_ao": {
+    "agg": {
+      "indist_oracle": 0.748,
+      "indist_learned": 0.748,
+      "unseen_oracle": 0.021,
+      "probe_s_t": 0.555,
+      "params": 482561
+    },
+    "per_seed": [
+      {
+        "params": 482561,
+        "indist_oracle": 0.783,
+        "indist_learned": 0.782,
+        "unseen_oracle": 0.007,
+        "probe_s_t": 0.578,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 0.988,
+          "3": 0.842,
+          "4": 0.596,
+          "5": 0.615,
+          "6": 0.656,
+          "7": 0.004,
+          "8": 0.002,
+          "9": 0.002,
+          "10": 0.021
+        }
+      },
+      {
+        "params": 482561,
+        "indist_oracle": 0.712,
+        "indist_learned": 0.714,
+        "unseen_oracle": 0.036,
+        "probe_s_t": 0.532,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 0.914,
+          "3": 0.775,
+          "4": 0.629,
+          "5": 0.521,
+          "6": 0.434,
+          "7": 0.064,
+          "8": 0.029,
+          "9": 0.018,
+          "10": 0.033
+        }
+      }
+    ]
+  },
+  "deep_all": {
+    "agg": {
+      "indist_oracle": 1.0,
+      "indist_learned": 1.0,
+      "unseen_oracle": 0.917,
+      "probe_s_t": 1.0,
+      "params": 482561
+    },
+    "per_seed": [
+      {
+        "params": 482561,
+        "indist_oracle": 1.0,
+        "indist_learned": 1.0,
+        "unseen_oracle": 0.93,
+        "probe_s_t": 1.0,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0,
+          "6": 1.0,
+          "7": 1.0,
+          "8": 0.992,
+          "9": 0.916,
+          "10": 0.812
+        }
+      },
+      {
+        "params": 482561,
+        "indist_oracle": 1.0,
+        "indist_learned": 1.0,
+        "unseen_oracle": 0.904,
+        "probe_s_t": 1.0,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0,
+          "6": 1.0,
+          "7": 1.0,
+          "8": 0.902,
+          "9": 0.879,
+          "10": 0.834
+        }
+      }
+    ]
+  },
+  "deep_every2": {
+    "agg": {
+      "indist_oracle": 0.946,
+      "indist_learned": 0.946,
+      "unseen_oracle": 0.478,
+      "probe_s_t": 0.919,
+      "params": 482561
+    },
+    "per_seed": [
+      {
+        "params": 482561,
+        "indist_oracle": 0.891,
+        "indist_learned": 0.891,
+        "unseen_oracle": 0.093,
+        "probe_s_t": 0.838,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 0.969,
+          "3": 0.91,
+          "4": 0.852,
+          "5": 0.828,
+          "6": 0.787,
+          "7": 0.24,
+          "8": 0.018,
+          "9": 0.043,
+          "10": 0.072
+        }
+      },
+      {
+        "params": 482561,
+        "indist_oracle": 1.0,
+        "indist_learned": 1.0,
+        "unseen_oracle": 0.863,
+        "probe_s_t": 1.0,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0,
+          "6": 1.0,
+          "7": 0.998,
+          "8": 0.969,
+          "9": 0.854,
+          "10": 0.629
+        }
+      }
+    ]
+  },
+  "deep_every3": {
+    "agg": {
+      "indist_oracle": 0.988,
+      "indist_learned": 0.951,
+      "unseen_oracle": 0.495,
+      "probe_s_t": 0.984,
+      "params": 482561
+    },
+    "per_seed": [
+      {
+        "params": 482561,
+        "indist_oracle": 1.0,
+        "indist_learned": 1.0,
+        "unseen_oracle": 0.789,
+        "probe_s_t": 1.0,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0,
+          "6": 1.0,
+          "7": 1.0,
+          "8": 0.912,
+          "9": 0.766,
+          "10": 0.48
+        }
+      },
+      {
+        "params": 482561,
+        "indist_oracle": 0.976,
+        "indist_learned": 0.901,
+        "unseen_oracle": 0.201,
+        "probe_s_t": 0.969,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 0.959,
+          "3": 0.98,
+          "4": 0.98,
+          "5": 0.992,
+          "6": 0.943,
+          "7": 0.529,
+          "8": 0.066,
+          "9": 0.076,
+          "10": 0.131
+        }
+      }
+    ]
+  },
+  "deep_first": {
+    "agg": {
+      "indist_oracle": 1.0,
+      "indist_learned": 1.0,
+      "unseen_oracle": 0.892,
+      "probe_s_t": 1.0,
+      "params": 482561
+    },
+    "per_seed": [
+      {
+        "params": 482561,
+        "indist_oracle": 1.0,
+        "indist_learned": 1.0,
+        "unseen_oracle": 0.881,
+        "probe_s_t": 1.0,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0,
+          "6": 1.0,
+          "7": 1.0,
+          "8": 0.99,
+          "9": 0.846,
+          "10": 0.686
+        }
+      },
+      {
+        "params": 482561,
+        "indist_oracle": 1.0,
+        "indist_learned": 1.0,
+        "unseen_oracle": 0.903,
+        "probe_s_t": 1.0,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0,
+          "6": 1.0,
+          "7": 1.0,
+          "8": 0.982,
+          "9": 0.881,
+          "10": 0.748
+        }
+      }
+    ]
+  },
+  "deep_last": {
+    "agg": {
+      "indist_oracle": 0.756,
+      "indist_learned": 0.754,
+      "unseen_oracle": 0.06,
+      "probe_s_t": 0.601,
+      "params": 482561
+    },
+    "per_seed": [
+      {
+        "params": 482561,
+        "indist_oracle": 0.784,
+        "indist_learned": 0.783,
+        "unseen_oracle": 0.059,
+        "probe_s_t": 0.624,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 0.945,
+          "3": 0.846,
+          "4": 0.75,
+          "5": 0.631,
+          "6": 0.533,
+          "7": 0.098,
+          "8": 0.043,
+          "9": 0.043,
+          "10": 0.051
+        }
+      },
+      {
+        "params": 482561,
+        "indist_oracle": 0.729,
+        "indist_learned": 0.724,
+        "unseen_oracle": 0.061,
+        "probe_s_t": 0.579,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 0.955,
+          "3": 0.805,
+          "4": 0.656,
+          "5": 0.52,
+          "6": 0.439,
+          "7": 0.105,
+          "8": 0.039,
+          "9": 0.021,
+          "10": 0.08
+        }
+      }
+    ]
+  },
+  "deep_noise.10": {
+    "agg": {
+      "indist_oracle": 1.0,
+      "indist_learned": 1.0,
+      "unseen_oracle": 0.971,
+      "probe_s_t": 1.0,
+      "params": 482561
+    },
+    "per_seed": [
+      {
+        "params": 482561,
+        "indist_oracle": 1.0,
+        "indist_learned": 1.0,
+        "unseen_oracle": 0.955,
+        "probe_s_t": 1.0,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0,
+          "6": 1.0,
+          "7": 1.0,
+          "8": 0.982,
+          "9": 0.943,
+          "10": 0.893
+        }
+      },
+      {
+        "params": 482561,
+        "indist_oracle": 1.0,
+        "indist_learned": 1.0,
+        "unseen_oracle": 0.987,
+        "probe_s_t": 1.0,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0,
+          "6": 1.0,
+          "7": 1.0,
+          "8": 1.0,
+          "9": 1.0,
+          "10": 0.947
+        }
+      }
+    ]
+  },
+  "deep_noise.25": {
+    "agg": {
+      "indist_oracle": 1.0,
+      "indist_learned": 0.75,
+      "unseen_oracle": 0.891,
+      "probe_s_t": 1.0,
+      "params": 482561
+    },
+    "per_seed": [
+      {
+        "params": 482561,
+        "indist_oracle": 0.999,
+        "indist_learned": 0.499,
+        "unseen_oracle": 0.791,
+        "probe_s_t": 1.0,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 0.998,
+          "3": 0.998,
+          "4": 1.0,
+          "5": 1.0,
+          "6": 1.0,
+          "7": 0.998,
+          "8": 0.859,
+          "9": 0.732,
+          "10": 0.576
+        }
+      },
+      {
+        "params": 482561,
+        "indist_oracle": 1.0,
+        "indist_learned": 1.0,
+        "unseen_oracle": 0.991,
+        "probe_s_t": 1.0,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0,
+          "5": 1.0,
+          "6": 1.0,
+          "7": 1.0,
+          "8": 0.994,
+          "9": 0.986,
+          "10": 0.984
+        }
+      }
+    ]
+  },
+  "deep_noise.50": {
+    "agg": {
+      "indist_oracle": 0.497,
+      "indist_learned": 0.497,
+      "unseen_oracle": 0.058,
+      "probe_s_t": 0.483,
+      "params": 482561
+    },
+    "per_seed": [
+      {
+        "params": 482561,
+        "indist_oracle": 0.476,
+        "indist_learned": 0.476,
+        "unseen_oracle": 0.051,
+        "probe_s_t": 0.479,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 0.648,
+          "3": 0.406,
+          "4": 0.303,
+          "5": 0.23,
+          "6": 0.271,
+          "7": 0.158,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.047
+        }
+      },
+      {
+        "params": 482561,
+        "indist_oracle": 0.518,
+        "indist_learned": 0.519,
+        "unseen_oracle": 0.066,
+        "probe_s_t": 0.487,
+        "oracle_by_k": {
+          "1": 1.0,
+          "2": 0.697,
+          "3": 0.486,
+          "4": 0.354,
+          "5": 0.287,
+          "6": 0.287,
+          "7": 0.17,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.094
+        }
+      }
+    ]
+  }
+}

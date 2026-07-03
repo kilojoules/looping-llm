@@ -1,0 +1,374 @@
+{
+  "iterperm": {
+    "kind": "count-defined",
+    "k_target": 6,
+    "per_seed": {
+      "0": {
+        "1": {
+          "learned": 0.998,
+          "content": 0.0,
+          "convergence": 0.002,
+          "oracle": 0.012,
+          "hs_learned": 1.0,
+          "hs_content": 3.31
+        },
+        "2": {
+          "learned": 0.865,
+          "content": 0.0,
+          "convergence": 0.027,
+          "oracle": 0.043,
+          "hs_learned": 2.0,
+          "hs_content": 3.46
+        },
+        "3": {
+          "learned": 0.715,
+          "content": 0.564,
+          "convergence": 0.033,
+          "oracle": 0.047,
+          "hs_learned": 3.0,
+          "hs_content": 3.44
+        },
+        "4": {
+          "learned": 0.584,
+          "content": 0.389,
+          "convergence": 0.062,
+          "oracle": 0.047,
+          "hs_learned": 4.0,
+          "hs_content": 3.39
+        },
+        "5": {
+          "learned": 0.443,
+          "content": 0.0,
+          "convergence": 0.064,
+          "oracle": 0.055,
+          "hs_learned": 5.0,
+          "hs_content": 3.44
+        },
+        "6": {
+          "learned": 0.32,
+          "content": 0.0,
+          "convergence": 0.105,
+          "oracle": 0.066,
+          "hs_learned": 6.0,
+          "hs_content": 3.43
+        },
+        "7": {
+          "learned": 0.037,
+          "content": 0.0,
+          "convergence": 0.078,
+          "oracle": 0.072,
+          "hs_learned": 5.0,
+          "hs_content": 3.43
+        },
+        "8": {
+          "learned": 0.035,
+          "content": 0.0,
+          "convergence": 0.088,
+          "oracle": 0.096,
+          "hs_learned": 5.0,
+          "hs_content": 3.46
+        },
+        "9": {
+          "learned": 0.053,
+          "content": 0.0,
+          "convergence": 0.076,
+          "oracle": 0.066,
+          "hs_learned": 5.0,
+          "hs_content": 3.44
+        },
+        "10": {
+          "learned": 0.049,
+          "content": 0.0,
+          "convergence": 0.072,
+          "oracle": 0.088,
+          "hs_learned": 5.0,
+          "hs_content": 3.42
+        },
+        "11": {
+          "learned": 0.049,
+          "content": 0.0,
+          "convergence": 0.09,
+          "oracle": 0.078,
+          "hs_learned": 4.96,
+          "hs_content": 3.45
+        }
+      },
+      "1": {
+        "1": {
+          "learned": 1.0,
+          "content": 0.0,
+          "convergence": 0.0,
+          "oracle": 0.0,
+          "hs_learned": 1.0,
+          "hs_content": 3.43
+        },
+        "2": {
+          "learned": 0.523,
+          "content": 0.0,
+          "convergence": 0.037,
+          "oracle": 0.031,
+          "hs_learned": 2.0,
+          "hs_content": 3.44
+        },
+        "3": {
+          "learned": 0.203,
+          "content": 0.557,
+          "convergence": 0.061,
+          "oracle": 0.057,
+          "hs_learned": 3.0,
+          "hs_content": 3.44
+        },
+        "4": {
+          "learned": 0.145,
+          "content": 0.438,
+          "convergence": 0.082,
+          "oracle": 0.072,
+          "hs_learned": 4.0,
+          "hs_content": 3.44
+        },
+        "5": {
+          "learned": 0.086,
+          "content": 0.0,
+          "convergence": 0.061,
+          "oracle": 0.088,
+          "hs_learned": 5.0,
+          "hs_content": 3.46
+        },
+        "6": {
+          "learned": 0.096,
+          "content": 0.0,
+          "convergence": 0.092,
+          "oracle": 0.062,
+          "hs_learned": 6.0,
+          "hs_content": 3.45
+        },
+        "7": {
+          "learned": 0.078,
+          "content": 0.0,
+          "convergence": 0.096,
+          "oracle": 0.105,
+          "hs_learned": 4.0,
+          "hs_content": 3.46
+        },
+        "8": {
+          "learned": 0.057,
+          "content": 0.0,
+          "convergence": 0.084,
+          "oracle": 0.082,
+          "hs_learned": 4.0,
+          "hs_content": 3.44
+        },
+        "9": {
+          "learned": 0.062,
+          "content": 0.0,
+          "convergence": 0.068,
+          "oracle": 0.086,
+          "hs_learned": 4.0,
+          "hs_content": 3.45
+        },
+        "10": {
+          "learned": 0.068,
+          "content": 0.0,
+          "convergence": 0.074,
+          "oracle": 0.086,
+          "hs_learned": 4.12,
+          "hs_content": 3.46
+        },
+        "11": {
+          "learned": 0.055,
+          "content": 0.0,
+          "convergence": 0.074,
+          "oracle": 0.07,
+          "hs_learned": 4.0,
+          "hs_content": 3.45
+        }
+      }
+    }
+  },
+  "sink": {
+    "kind": "content-detectable",
+    "k_target": 5,
+    "per_seed": {
+      "0": {
+        "1": {
+          "learned": 0.963,
+          "content": 0.645,
+          "convergence": 0.781,
+          "oracle": 0.166,
+          "hs_learned": 1.05,
+          "hs_content": 2.17
+        },
+        "2": {
+          "learned": 0.984,
+          "content": 0.697,
+          "convergence": 0.871,
+          "oracle": 0.205,
+          "hs_learned": 2.03,
+          "hs_content": 2.81
+        },
+        "3": {
+          "learned": 0.971,
+          "content": 0.668,
+          "convergence": 0.906,
+          "oracle": 0.178,
+          "hs_learned": 3.04,
+          "hs_content": 3.09
+        },
+        "4": {
+          "learned": 0.947,
+          "content": 0.426,
+          "convergence": 0.965,
+          "oracle": 0.225,
+          "hs_learned": 3.98,
+          "hs_content": 3.29
+        },
+        "5": {
+          "learned": 0.834,
+          "content": 0.367,
+          "convergence": 0.832,
+          "oracle": 0.18,
+          "hs_learned": 4.78,
+          "hs_content": 3.3
+        },
+        "6": {
+          "learned": 0.855,
+          "content": 0.391,
+          "convergence": 0.834,
+          "oracle": 0.197,
+          "hs_learned": 4.8,
+          "hs_content": 3.36
+        },
+        "7": {
+          "learned": 0.84,
+          "content": 0.422,
+          "convergence": 0.828,
+          "oracle": 0.184,
+          "hs_learned": 4.73,
+          "hs_content": 3.39
+        },
+        "8": {
+          "learned": 0.85,
+          "content": 0.422,
+          "convergence": 0.84,
+          "oracle": 0.17,
+          "hs_learned": 4.73,
+          "hs_content": 3.37
+        },
+        "9": {
+          "learned": 0.838,
+          "content": 0.434,
+          "convergence": 0.844,
+          "oracle": 0.174,
+          "hs_learned": 4.73,
+          "hs_content": 3.37
+        },
+        "10": {
+          "learned": 0.881,
+          "content": 0.439,
+          "convergence": 0.844,
+          "oracle": 0.178,
+          "hs_learned": 4.77,
+          "hs_content": 3.34
+        },
+        "11": {
+          "learned": 0.863,
+          "content": 0.443,
+          "convergence": 0.814,
+          "oracle": 0.166,
+          "hs_learned": 4.75,
+          "hs_content": 3.41
+        }
+      },
+      "1": {
+        "1": {
+          "learned": 0.998,
+          "content": 0.873,
+          "convergence": 0.779,
+          "oracle": 0.299,
+          "hs_learned": 1.0,
+          "hs_content": 1.27
+        },
+        "2": {
+          "learned": 0.998,
+          "content": 0.912,
+          "convergence": 0.738,
+          "oracle": 0.248,
+          "hs_learned": 2.0,
+          "hs_content": 2.34
+        },
+        "3": {
+          "learned": 0.992,
+          "content": 0.744,
+          "convergence": 0.738,
+          "oracle": 0.238,
+          "hs_learned": 3.02,
+          "hs_content": 3.22
+        },
+        "4": {
+          "learned": 0.975,
+          "content": 0.541,
+          "convergence": 0.93,
+          "oracle": 0.221,
+          "hs_learned": 4.02,
+          "hs_content": 3.8
+        },
+        "5": {
+          "learned": 0.924,
+          "content": 0.598,
+          "convergence": 0.9,
+          "oracle": 0.275,
+          "hs_learned": 4.9,
+          "hs_content": 4.12
+        },
+        "6": {
+          "learned": 0.686,
+          "content": 0.621,
+          "convergence": 0.848,
+          "oracle": 0.291,
+          "hs_learned": 4.94,
+          "hs_content": 4.14
+        },
+        "7": {
+          "learned": 0.814,
+          "content": 0.619,
+          "convergence": 0.85,
+          "oracle": 0.297,
+          "hs_learned": 4.86,
+          "hs_content": 4.18
+        },
+        "8": {
+          "learned": 0.822,
+          "content": 0.604,
+          "convergence": 0.846,
+          "oracle": 0.293,
+          "hs_learned": 4.86,
+          "hs_content": 4.19
+        },
+        "9": {
+          "learned": 0.863,
+          "content": 0.602,
+          "convergence": 0.863,
+          "oracle": 0.283,
+          "hs_learned": 4.87,
+          "hs_content": 4.16
+        },
+        "10": {
+          "learned": 0.854,
+          "content": 0.662,
+          "convergence": 0.873,
+          "oracle": 0.287,
+          "hs_learned": 4.87,
+          "hs_content": 4.21
+        },
+        "11": {
+          "learned": 0.854,
+          "content": 0.668,
+          "convergence": 0.891,
+          "oracle": 0.289,
+          "hs_learned": 4.89,
+          "hs_content": 4.15
+        }
+      }
+    }
+  }
+}

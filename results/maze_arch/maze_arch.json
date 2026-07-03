@@ -1,0 +1,1092 @@
+{
+  "rec2": {
+    "0": {
+      "9": {
+        "conv_step": 2.9,
+        "path_len": 18.9,
+        "fixedT": 4,
+        "evalT": 50,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 0.99,
+          "iou": 0.997
+        },
+        "learned": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.938,
+          "iou": 0.993
+        }
+      },
+      "15": {
+        "conv_step": 7.3,
+        "path_len": 50.8,
+        "fixedT": 4,
+        "evalT": 52,
+        "best": {
+          "exact": 0.875,
+          "iou": 0.96
+        },
+        "convergence": {
+          "exact": 0.76,
+          "iou": 0.979
+        },
+        "learned": {
+          "exact": 0.844,
+          "iou": 0.979
+        },
+        "fixed": {
+          "exact": 0.146,
+          "iou": 0.825
+        }
+      },
+      "21": {
+        "conv_step": 11.8,
+        "path_len": 92.8,
+        "fixedT": 4,
+        "evalT": 73,
+        "best": {
+          "exact": 0.234,
+          "iou": 0.62
+        },
+        "convergence": {
+          "exact": 0.094,
+          "iou": 0.817
+        },
+        "learned": {
+          "exact": 0.156,
+          "iou": 0.813
+        },
+        "fixed": {
+          "exact": 0.016,
+          "iou": 0.672
+        }
+      },
+      "27": {
+        "conv_step": 16.2,
+        "path_len": 150.5,
+        "fixedT": 4,
+        "evalT": 94,
+        "best": {
+          "exact": 0.0,
+          "iou": 0.51
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.731
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.726
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.608
+        }
+      }
+    },
+    "1": {
+      "9": {
+        "conv_step": 2.7,
+        "path_len": 18.9,
+        "fixedT": 4,
+        "evalT": 50,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "learned": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.979,
+          "iou": 0.997
+        }
+      },
+      "15": {
+        "conv_step": 7.7,
+        "path_len": 50.8,
+        "fixedT": 4,
+        "evalT": 52,
+        "best": {
+          "exact": 0.917,
+          "iou": 0.967
+        },
+        "convergence": {
+          "exact": 0.719,
+          "iou": 0.971
+        },
+        "learned": {
+          "exact": 0.844,
+          "iou": 0.977
+        },
+        "fixed": {
+          "exact": 0.177,
+          "iou": 0.808
+        }
+      },
+      "21": {
+        "conv_step": 14.5,
+        "path_len": 92.8,
+        "fixedT": 4,
+        "evalT": 73,
+        "best": {
+          "exact": 0.188,
+          "iou": 0.605
+        },
+        "convergence": {
+          "exact": 0.109,
+          "iou": 0.794
+        },
+        "learned": {
+          "exact": 0.094,
+          "iou": 0.777
+        },
+        "fixed": {
+          "exact": 0.016,
+          "iou": 0.659
+        }
+      },
+      "27": {
+        "conv_step": 20.4,
+        "path_len": 150.5,
+        "fixedT": 4,
+        "evalT": 94,
+        "best": {
+          "exact": 0.0,
+          "iou": 0.503
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.675
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.664
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.599
+        }
+      }
+    },
+    "2": {
+      "9": {
+        "conv_step": 2.9,
+        "path_len": 18.9,
+        "fixedT": 4,
+        "evalT": 50,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 0.979,
+          "iou": 0.994
+        },
+        "learned": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.865,
+          "iou": 0.984
+        }
+      },
+      "15": {
+        "conv_step": 8.0,
+        "path_len": 50.8,
+        "fixedT": 4,
+        "evalT": 52,
+        "best": {
+          "exact": 0.948,
+          "iou": 0.98
+        },
+        "convergence": {
+          "exact": 0.635,
+          "iou": 0.976
+        },
+        "learned": {
+          "exact": 0.802,
+          "iou": 0.975
+        },
+        "fixed": {
+          "exact": 0.135,
+          "iou": 0.818
+        }
+      },
+      "21": {
+        "conv_step": 14.0,
+        "path_len": 92.8,
+        "fixedT": 4,
+        "evalT": 73,
+        "best": {
+          "exact": 0.297,
+          "iou": 0.634
+        },
+        "convergence": {
+          "exact": 0.188,
+          "iou": 0.781
+        },
+        "learned": {
+          "exact": 0.188,
+          "iou": 0.772
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.66
+        }
+      },
+      "27": {
+        "conv_step": 19.6,
+        "path_len": 150.5,
+        "fixedT": 4,
+        "evalT": 94,
+        "best": {
+          "exact": 0.0,
+          "iou": 0.496
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.688
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.684
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.6
+        }
+      }
+    }
+  },
+  "rec1": {
+    "0": {
+      "9": {
+        "conv_step": 5.2,
+        "path_len": 18.9,
+        "fixedT": 8,
+        "evalT": 63,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 0.594,
+          "iou": 0.939
+        },
+        "learned": {
+          "exact": 0.99,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.688,
+          "iou": 0.947
+        }
+      },
+      "15": {
+        "conv_step": 12.8,
+        "path_len": 50.8,
+        "fixedT": 8,
+        "evalT": 105,
+        "best": {
+          "exact": 0.833,
+          "iou": 0.949
+        },
+        "convergence": {
+          "exact": 0.24,
+          "iou": 0.91
+        },
+        "learned": {
+          "exact": 0.688,
+          "iou": 0.959
+        },
+        "fixed": {
+          "exact": 0.021,
+          "iou": 0.795
+        }
+      },
+      "21": {
+        "conv_step": 24.2,
+        "path_len": 92.8,
+        "fixedT": 8,
+        "evalT": 147,
+        "best": {
+          "exact": 0.172,
+          "iou": 0.567
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.816
+        },
+        "learned": {
+          "exact": 0.062,
+          "iou": 0.841
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.642
+        }
+      },
+      "27": {
+        "conv_step": 43.8,
+        "path_len": 150.5,
+        "fixedT": 8,
+        "evalT": 189,
+        "best": {
+          "exact": 0.0,
+          "iou": 0.473
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.636
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.711
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.586
+        }
+      }
+    },
+    "1": {
+      "9": {
+        "conv_step": 5.0,
+        "path_len": 18.9,
+        "fixedT": 8,
+        "evalT": 63,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 0.688,
+          "iou": 0.966
+        },
+        "learned": {
+          "exact": 0.99,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.875,
+          "iou": 0.987
+        }
+      },
+      "15": {
+        "conv_step": 13.0,
+        "path_len": 50.8,
+        "fixedT": 8,
+        "evalT": 105,
+        "best": {
+          "exact": 0.854,
+          "iou": 0.939
+        },
+        "convergence": {
+          "exact": 0.219,
+          "iou": 0.897
+        },
+        "learned": {
+          "exact": 0.542,
+          "iou": 0.944
+        },
+        "fixed": {
+          "exact": 0.062,
+          "iou": 0.786
+        }
+      },
+      "21": {
+        "conv_step": 24.5,
+        "path_len": 92.8,
+        "fixedT": 8,
+        "evalT": 147,
+        "best": {
+          "exact": 0.203,
+          "iou": 0.571
+        },
+        "convergence": {
+          "exact": 0.094,
+          "iou": 0.797
+        },
+        "learned": {
+          "exact": 0.125,
+          "iou": 0.791
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.654
+        }
+      },
+      "27": {
+        "conv_step": 32.9,
+        "path_len": 150.5,
+        "fixedT": 8,
+        "evalT": 189,
+        "best": {
+          "exact": 0.0,
+          "iou": 0.463
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.696
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.696
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.599
+        }
+      }
+    },
+    "2": {
+      "9": {
+        "conv_step": 4.8,
+        "path_len": 18.9,
+        "fixedT": 8,
+        "evalT": 63,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 0.615,
+          "iou": 0.941
+        },
+        "learned": {
+          "exact": 0.99,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.865,
+          "iou": 0.987
+        }
+      },
+      "15": {
+        "conv_step": 12.5,
+        "path_len": 50.8,
+        "fixedT": 8,
+        "evalT": 105,
+        "best": {
+          "exact": 0.823,
+          "iou": 0.91
+        },
+        "convergence": {
+          "exact": 0.281,
+          "iou": 0.904
+        },
+        "learned": {
+          "exact": 0.677,
+          "iou": 0.952
+        },
+        "fixed": {
+          "exact": 0.062,
+          "iou": 0.797
+        }
+      },
+      "21": {
+        "conv_step": 21.7,
+        "path_len": 92.8,
+        "fixedT": 8,
+        "evalT": 147,
+        "best": {
+          "exact": 0.188,
+          "iou": 0.554
+        },
+        "convergence": {
+          "exact": 0.078,
+          "iou": 0.765
+        },
+        "learned": {
+          "exact": 0.094,
+          "iou": 0.766
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.658
+        }
+      },
+      "27": {
+        "conv_step": 27.2,
+        "path_len": 150.5,
+        "fixedT": 8,
+        "evalT": 189,
+        "best": {
+          "exact": 0.0,
+          "iou": 0.456
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.68
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.687
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.599
+        }
+      }
+    }
+  },
+  "untied2": {
+    "0": {
+      "9": {
+        "conv_step": 2.8,
+        "path_len": 18.9,
+        "fixedT": 4,
+        "evalT": 50,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 0.979,
+          "iou": 0.997
+        },
+        "learned": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.948,
+          "iou": 0.994
+        }
+      },
+      "15": {
+        "conv_step": 8.1,
+        "path_len": 50.8,
+        "fixedT": 4,
+        "evalT": 52,
+        "best": {
+          "exact": 0.958,
+          "iou": 0.975
+        },
+        "convergence": {
+          "exact": 0.792,
+          "iou": 0.975
+        },
+        "learned": {
+          "exact": 0.906,
+          "iou": 0.979
+        },
+        "fixed": {
+          "exact": 0.062,
+          "iou": 0.845
+        }
+      },
+      "21": {
+        "conv_step": 17.6,
+        "path_len": 92.8,
+        "fixedT": 4,
+        "evalT": 73,
+        "best": {
+          "exact": 0.25,
+          "iou": 0.62
+        },
+        "convergence": {
+          "exact": 0.109,
+          "iou": 0.775
+        },
+        "learned": {
+          "exact": 0.156,
+          "iou": 0.772
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.682
+        }
+      },
+      "27": {
+        "conv_step": 28.7,
+        "path_len": 150.5,
+        "fixedT": 4,
+        "evalT": 94,
+        "best": {
+          "exact": 0.016,
+          "iou": 0.513
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.683
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.689
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.612
+        }
+      }
+    },
+    "1": {
+      "9": {
+        "conv_step": 3.2,
+        "path_len": 18.9,
+        "fixedT": 5,
+        "evalT": 50,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 0.979,
+          "iou": 0.997
+        },
+        "learned": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.958,
+          "iou": 0.997
+        }
+      },
+      "15": {
+        "conv_step": 9.2,
+        "path_len": 50.8,
+        "fixedT": 5,
+        "evalT": 52,
+        "best": {
+          "exact": 0.854,
+          "iou": 0.931
+        },
+        "convergence": {
+          "exact": 0.594,
+          "iou": 0.945
+        },
+        "learned": {
+          "exact": 0.719,
+          "iou": 0.952
+        },
+        "fixed": {
+          "exact": 0.135,
+          "iou": 0.837
+        }
+      },
+      "21": {
+        "conv_step": 17.5,
+        "path_len": 92.8,
+        "fixedT": 5,
+        "evalT": 73,
+        "best": {
+          "exact": 0.219,
+          "iou": 0.595
+        },
+        "convergence": {
+          "exact": 0.062,
+          "iou": 0.752
+        },
+        "learned": {
+          "exact": 0.094,
+          "iou": 0.744
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.679
+        }
+      },
+      "27": {
+        "conv_step": 23.0,
+        "path_len": 150.5,
+        "fixedT": 5,
+        "evalT": 94,
+        "best": {
+          "exact": 0.0,
+          "iou": 0.499
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.657
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.65
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.614
+        }
+      }
+    }
+  },
+  "rec2_T12": {
+    "0": {
+      "9": {
+        "conv_step": 2.2,
+        "path_len": 18.9,
+        "fixedT": 3,
+        "evalT": 50,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "learned": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.917,
+          "iou": 0.986
+        }
+      },
+      "15": {
+        "conv_step": 6.4,
+        "path_len": 50.8,
+        "fixedT": 3,
+        "evalT": 52,
+        "best": {
+          "exact": 0.833,
+          "iou": 0.928
+        },
+        "convergence": {
+          "exact": 0.771,
+          "iou": 0.946
+        },
+        "learned": {
+          "exact": 0.75,
+          "iou": 0.967
+        },
+        "fixed": {
+          "exact": 0.135,
+          "iou": 0.825
+        }
+      },
+      "21": {
+        "conv_step": 20.4,
+        "path_len": 92.8,
+        "fixedT": 3,
+        "evalT": 73,
+        "best": {
+          "exact": 0.172,
+          "iou": 0.606
+        },
+        "convergence": {
+          "exact": 0.125,
+          "iou": 0.503
+        },
+        "learned": {
+          "exact": 0.078,
+          "iou": 0.787
+        },
+        "fixed": {
+          "exact": 0.016,
+          "iou": 0.683
+        }
+      },
+      "27": {
+        "conv_step": 34.0,
+        "path_len": 150.5,
+        "fixedT": 3,
+        "evalT": 94,
+        "best": {
+          "exact": 0.016,
+          "iou": 0.528
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.261
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.714
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.618
+        }
+      }
+    },
+    "1": {
+      "9": {
+        "conv_step": 2.3,
+        "path_len": 18.9,
+        "fixedT": 3,
+        "evalT": 50,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "learned": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.917,
+          "iou": 0.989
+        }
+      },
+      "15": {
+        "conv_step": 7.3,
+        "path_len": 50.8,
+        "fixedT": 3,
+        "evalT": 52,
+        "best": {
+          "exact": 0.823,
+          "iou": 0.934
+        },
+        "convergence": {
+          "exact": 0.698,
+          "iou": 0.929
+        },
+        "learned": {
+          "exact": 0.74,
+          "iou": 0.976
+        },
+        "fixed": {
+          "exact": 0.115,
+          "iou": 0.8
+        }
+      },
+      "21": {
+        "conv_step": 20.7,
+        "path_len": 92.8,
+        "fixedT": 3,
+        "evalT": 73,
+        "best": {
+          "exact": 0.094,
+          "iou": 0.568
+        },
+        "convergence": {
+          "exact": 0.047,
+          "iou": 0.378
+        },
+        "learned": {
+          "exact": 0.062,
+          "iou": 0.817
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.653
+        }
+      },
+      "27": {
+        "conv_step": 25.5,
+        "path_len": 150.5,
+        "fixedT": 3,
+        "evalT": 94,
+        "best": {
+          "exact": 0.0,
+          "iou": 0.508
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.24
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.698
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.592
+        }
+      }
+    }
+  },
+  "untied2_T12": {
+    "0": {
+      "9": {
+        "conv_step": 2.4,
+        "path_len": 18.9,
+        "fixedT": 4,
+        "evalT": 50,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 0.99,
+          "iou": 1.0
+        },
+        "learned": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.938,
+          "iou": 0.993
+        }
+      },
+      "15": {
+        "conv_step": 7.7,
+        "path_len": 50.8,
+        "fixedT": 4,
+        "evalT": 52,
+        "best": {
+          "exact": 0.896,
+          "iou": 0.957
+        },
+        "convergence": {
+          "exact": 0.854,
+          "iou": 0.948
+        },
+        "learned": {
+          "exact": 0.875,
+          "iou": 0.982
+        },
+        "fixed": {
+          "exact": 0.219,
+          "iou": 0.886
+        }
+      },
+      "21": {
+        "conv_step": 30.8,
+        "path_len": 92.8,
+        "fixedT": 4,
+        "evalT": 73,
+        "best": {
+          "exact": 0.156,
+          "iou": 0.608
+        },
+        "convergence": {
+          "exact": 0.125,
+          "iou": 0.447
+        },
+        "learned": {
+          "exact": 0.109,
+          "iou": 0.794
+        },
+        "fixed": {
+          "exact": 0.016,
+          "iou": 0.718
+        }
+      },
+      "27": {
+        "conv_step": 60.1,
+        "path_len": 150.5,
+        "fixedT": 4,
+        "evalT": 94,
+        "best": {
+          "exact": 0.0,
+          "iou": 0.523
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.236
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.702
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.629
+        }
+      }
+    },
+    "1": {
+      "9": {
+        "conv_step": 2.2,
+        "path_len": 18.9,
+        "fixedT": 3,
+        "evalT": 50,
+        "best": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "convergence": {
+          "exact": 0.99,
+          "iou": 0.999
+        },
+        "learned": {
+          "exact": 1.0,
+          "iou": 1.0
+        },
+        "fixed": {
+          "exact": 0.833,
+          "iou": 0.982
+        }
+      },
+      "15": {
+        "conv_step": 6.7,
+        "path_len": 50.8,
+        "fixedT": 3,
+        "evalT": 52,
+        "best": {
+          "exact": 0.896,
+          "iou": 0.952
+        },
+        "convergence": {
+          "exact": 0.854,
+          "iou": 0.941
+        },
+        "learned": {
+          "exact": 0.885,
+          "iou": 0.976
+        },
+        "fixed": {
+          "exact": 0.062,
+          "iou": 0.827
+        }
+      },
+      "21": {
+        "conv_step": 15.4,
+        "path_len": 92.8,
+        "fixedT": 3,
+        "evalT": 73,
+        "best": {
+          "exact": 0.219,
+          "iou": 0.616
+        },
+        "convergence": {
+          "exact": 0.156,
+          "iou": 0.416
+        },
+        "learned": {
+          "exact": 0.203,
+          "iou": 0.82
+        },
+        "fixed": {
+          "exact": 0.016,
+          "iou": 0.676
+        }
+      },
+      "27": {
+        "conv_step": 19.7,
+        "path_len": 150.5,
+        "fixedT": 3,
+        "evalT": 94,
+        "best": {
+          "exact": 0.0,
+          "iou": 0.507
+        },
+        "convergence": {
+          "exact": 0.0,
+          "iou": 0.063
+        },
+        "learned": {
+          "exact": 0.0,
+          "iou": 0.714
+        },
+        "fixed": {
+          "exact": 0.0,
+          "iou": 0.596
+        }
+      }
+    }
+  }
+}

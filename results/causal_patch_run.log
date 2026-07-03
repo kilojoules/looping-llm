@@ -1,0 +1,12 @@
+training deep-sup recurrent (S=8, k<=6, seed=0) ...
+crystallization: s_t-probe mean(k<=6) = 1.0  (OK)
+decode-pi self-check (pi(s_1)==s_2): 1.00 (should be 1.0)
+
+=== causal patch at t0=2: inject counterfactual c, expect answer = pi^(k-2)(c) ===
+  k=4 (continue 2 hops): mean-patch->cf=0.73 (stays-true 0.05) | ctrl random->cf=0.12 placebo->cf=0.11 | unpatched_acc=1.00
+  k=5 (continue 3 hops): mean-patch->cf=0.63 (stays-true 0.07) | ctrl random->cf=0.12 placebo->cf=0.10 | unpatched_acc=1.00
+  k=6 (continue 4 hops): mean-patch->cf=0.57 (stays-true 0.07) | ctrl random->cf=0.12 placebo->cf=0.10 | unpatched_acc=1.00
+
+=== mean steer-to-counterfactual: mean-patch=0.641  random=0.121  placebo=0.102 (probe=1.0) ===
+VERDICT: FAITHFUL — decoded s_t is causal: patching it steers to the exact pi^(k-t0)(c) continuation, controls do not
+saved results/causal_patch/causal_patch.json

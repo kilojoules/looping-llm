@@ -1,0 +1,7 @@
+  tied+inject(add)   params=483K  in-dist oracle=1.000  unseen=0.878
+  tied,no-inject     params=483K  in-dist oracle=0.127  unseen=0.115
+  vanilla(untied)    params=1218K  in-dist oracle=0.550  unseen=0.016
+
+=== in-dist oracle: tied+inject=1.0  tied-no-inject=0.127  vanilla-untied=0.55 (chance=0.125) ===
+VERDICT: RE-INJECTION is the active ingredient — the tied core learns the reusable operator ONLY with re-injection
+saved results/depth_width/depth_width.json

@@ -1,0 +1,23 @@
+  cot_ref: in-dist acc=1.000 unseen=0.000
+  b=1   : in-dist oracle=0.129 unseen=0.121 probe_s_t=0.134
+  b=2   : in-dist oracle=0.179 unseen=0.099 probe_s_t=0.184
+  b=3   : in-dist oracle=0.723 unseen=0.498 probe_s_t=0.732
+  b=4   : in-dist oracle=1.000 unseen=0.896 probe_s_t=1.0
+2026-06-16 01:59:46.907 python3[91944:7079550] Error creating directory 
+ The volume ‚ÄúMacintosh HD‚Äù is out of space. You can‚Äôt save the file ‚Äúmpsgraph-91944-2026-06-16_1_59_46‚ÄØAM-1297661523‚Äù because the volume ‚ÄúMacintosh HD‚Äù is out of space.
+  b=8   : in-dist oracle=1.000 unseen=0.903 probe_s_t=1.0
+  b=16  : in-dist oracle=1.000 unseen=0.748 probe_s_t=0.998
+  b=None: in-dist oracle=1.000 unseen=0.893 probe_s_t=1.0
+
+=== register-width sweep (S=8, log2_S=3.0, k<=6) ===
+   b=1     in-dist oracle=0.129  probe=0.134  <-- below half-of-full
+   b=2     in-dist oracle=0.179  probe=0.184  <-- below half-of-full
+   b=3     in-dist oracle=0.723  probe=0.732
+   b=4     in-dist oracle=1.000  probe=1.0
+   b=8     in-dist oracle=1.000  probe=1.0
+   b=16    in-dist oracle=1.000  probe=0.998
+   b=None  in-dist oracle=1.000  probe=1.0
+  full-register in-dist=1.000; crossover b* (first width below half) ~ 1; log2(S)=3.0
+  VERDICT: the continuous register out-carries a discrete token down to b~1 (compare to log2(S)=3.0) — locates where visibility stops being free
+
+saved results/cot_vs_loop/cot_vs_loop.json

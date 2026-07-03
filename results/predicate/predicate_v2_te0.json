@@ -1,0 +1,114 @@
+{
+  "0": {
+    "1": {
+      "gate_agnostic": 0.161,
+      "decoded_pred": 0.984,
+      "convergence": 0.029,
+      "oracle": 0.984
+    },
+    "2": {
+      "gate_agnostic": 0.161,
+      "decoded_pred": 0.479,
+      "convergence": 0.034,
+      "oracle": 0.547
+    },
+    "3": {
+      "gate_agnostic": 0.427,
+      "decoded_pred": 0.286,
+      "convergence": 0.023,
+      "oracle": 0.466
+    },
+    "4": {
+      "gate_agnostic": 0.193,
+      "decoded_pred": 0.268,
+      "convergence": 0.034,
+      "oracle": 0.701
+    },
+    "5": {
+      "gate_agnostic": 0.115,
+      "decoded_pred": 0.276,
+      "convergence": 0.107,
+      "oracle": 0.995
+    },
+    "6": {
+      "gate_agnostic": 0.0,
+      "decoded_pred": 0.016,
+      "convergence": 0.474,
+      "oracle": 0.859
+    },
+    "7": {
+      "gate_agnostic": 0.0,
+      "decoded_pred": 0.0,
+      "convergence": 0.135,
+      "oracle": 0.146
+    },
+    "8": {
+      "gate_agnostic": 0.0,
+      "decoded_pred": 0.003,
+      "convergence": 0.031,
+      "oracle": 0.055
+    },
+    "9": {
+      "gate_agnostic": 0.0,
+      "decoded_pred": 0.0,
+      "convergence": 0.034,
+      "oracle": 0.07
+    }
+  },
+  "1": {
+    "1": {
+      "gate_agnostic": 0.089,
+      "decoded_pred": 0.992,
+      "convergence": 0.049,
+      "oracle": 0.992
+    },
+    "2": {
+      "gate_agnostic": 0.146,
+      "decoded_pred": 0.263,
+      "convergence": 0.052,
+      "oracle": 0.94
+    },
+    "3": {
+      "gate_agnostic": 0.88,
+      "decoded_pred": 0.13,
+      "convergence": 0.036,
+      "oracle": 0.943
+    },
+    "4": {
+      "gate_agnostic": 0.224,
+      "decoded_pred": 0.128,
+      "convergence": 0.031,
+      "oracle": 0.987
+    },
+    "5": {
+      "gate_agnostic": 0.104,
+      "decoded_pred": 0.13,
+      "convergence": 0.281,
+      "oracle": 0.997
+    },
+    "6": {
+      "gate_agnostic": 0.0,
+      "decoded_pred": 0.0,
+      "convergence": 0.391,
+      "oracle": 0.648
+    },
+    "7": {
+      "gate_agnostic": 0.0,
+      "decoded_pred": 0.0,
+      "convergence": 0.042,
+      "oracle": 0.062
+    },
+    "8": {
+      "gate_agnostic": 0.0,
+      "decoded_pred": 0.0,
+      "convergence": 0.044,
+      "oracle": 0.065
+    },
+    "9": {
+      "gate_agnostic": 0.0,
+      "decoded_pred": 0.0,
+      "convergence": 0.047,
+      "oracle": 0.107
+    }
+  }
+}

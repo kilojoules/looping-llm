@@ -1,0 +1,30 @@
+{
+  "11": {
+    "convergence": 0.997,
+    "fixed_small": 0.992,
+    "learned": 1.0,
+    "conv_step": 3.8,
+    "path_len": 27.7
+  },
+  "17": {
+    "convergence": 0.928,
+    "fixed_small": 0.858,
+    "learned": 0.954,
+    "conv_step": 9.1,
+    "path_len": 65.1
+  },
+  "23": {
+    "convergence": 0.77,
+    "fixed_small": 0.679,
+    "learned": 0.793,
+    "conv_step": 14.6,
+    "path_len": 106.0
+  },
+  "29": {
+    "convergence": 0.687,
+    "fixed_small": 0.625,
+    "learned": 0.693,
+    "conv_step": 20.3,
+    "path_len": 169.0
+  }
+}

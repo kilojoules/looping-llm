@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.pt
+*.ckpt
+results/**/*.png
+results/**/*.csv
+results/**/runs/
+data/
+.venv/
+venv/
+.ipynb_checkpoints/

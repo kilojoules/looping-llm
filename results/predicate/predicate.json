@@ -1,0 +1,114 @@
+{
+  "0": {
+    "1": {
+      "learned": 1.0,
+      "content_hop": 1.0,
+      "convergence": 0.109,
+      "oracle": 1.0
+    },
+    "2": {
+      "learned": 1.0,
+      "content_hop": 1.0,
+      "convergence": 0.078,
+      "oracle": 1.0
+    },
+    "3": {
+      "learned": 1.0,
+      "content_hop": 1.0,
+      "convergence": 0.049,
+      "oracle": 1.0
+    },
+    "4": {
+      "learned": 1.0,
+      "content_hop": 1.0,
+      "convergence": 0.094,
+      "oracle": 1.0
+    },
+    "5": {
+      "learned": 1.0,
+      "content_hop": 1.0,
+      "convergence": 0.091,
+      "oracle": 1.0
+    },
+    "6": {
+      "learned": 0.984,
+      "content_hop": 0.089,
+      "convergence": 0.078,
+      "oracle": 1.0
+    },
+    "7": {
+      "learned": 0.464,
+      "content_hop": 0.07,
+      "convergence": 0.086,
+      "oracle": 1.0
+    },
+    "8": {
+      "learned": 0.023,
+      "content_hop": 0.047,
+      "convergence": 0.151,
+      "oracle": 0.924
+    },
+    "9": {
+      "learned": 0.005,
+      "content_hop": 0.008,
+      "convergence": 0.188,
+      "oracle": 0.378
+    }
+  },
+  "1": {
+    "1": {
+      "learned": 0.086,
+      "content_hop": 0.0,
+      "convergence": 0.102,
+      "oracle": 0.987
+    },
+    "2": {
+      "learned": 0.12,
+      "content_hop": 0.0,
+      "convergence": 0.052,
+      "oracle": 0.901
+    },
+    "3": {
+      "learned": 0.87,
+      "content_hop": 0.922,
+      "convergence": 0.057,
+      "oracle": 0.878
+    },
+    "4": {
+      "learned": 0.13,
+      "content_hop": 0.0,
+      "convergence": 0.065,
+      "oracle": 0.956
+    },
+    "5": {
+      "learned": 0.096,
+      "content_hop": 0.0,
+      "convergence": 0.138,
+      "oracle": 0.997
+    },
+    "6": {
+      "learned": 0.0,
+      "content_hop": 0.0,
+      "convergence": 0.323,
+      "oracle": 0.654
+    },
+    "7": {
+      "learned": 0.0,
+      "content_hop": 0.0,
+      "convergence": 0.089,
+      "oracle": 0.107
+    },
+    "8": {
+      "learned": 0.0,
+      "content_hop": 0.0,
+      "convergence": 0.083,
+      "oracle": 0.089
+    },
+    "9": {
+      "learned": 0.0,
+      "content_hop": 0.0,
+      "convergence": 0.112,
+      "oracle": 0.107
+    }
+  }
+}

@@ -1,0 +1,9 @@
+training deep-sup on dual_perm (sum of two chains, S=5, k<=4) ...
+  sum-task oracle@k: {1: 0.609, 2: 0.81, 3: 0.956, 4: 1.0}  (chance=0.2)
+
+=== linear decodability from h_t (chance=0.2) ===
+  supervised SUM s_t:        mean 0.94  per-step [0.786, 0.973, 1.0, 1.0]
+  individual partial A_t:    mean 0.605  per-step [0.656, 0.572, 0.54, 0.652]
+  individual partial B_t:    mean 0.564  per-step [0.655, 0.537, 0.495, 0.57]
+  sum-task acc=0.844; individual-partial decodability=0.585 (sum-decode=0.94); VERDICT: PARTIAL — individual partials only weakly decodable under superposition
+saved results/superposition/superposition.json

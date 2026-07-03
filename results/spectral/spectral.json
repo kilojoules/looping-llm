@@ -1,0 +1,34 @@
+{
+  "sink_s0": {
+    "kind": "content",
+    "conv_ood": 0.848,
+    "acc_at_k": 1.0,
+    "rho_answer_mean": 1.321,
+    "rho_answer_med": 1.319,
+    "rho_mid_mean": 1.183
+  },
+  "absorb_True_s0": {
+    "kind": "content",
+    "conv_ood": 0.944,
+    "acc_at_k": 1.0,
+    "rho_answer_mean": 1.336,
+    "rho_answer_med": 1.335,
+    "rho_mid_mean": 1.29
+  },
+  "absorb_False_s0": {
+    "kind": "count",
+    "conv_ood": 0.086,
+    "acc_at_k": 1.0,
+    "rho_answer_mean": 1.14,
+    "rho_answer_med": 1.141,
+    "rho_mid_mean": 1.119
+  },
+  "iperm_s0": {
+    "kind": "count",
+    "conv_ood": 0.075,
+    "acc_at_k": 1.0,
+    "rho_answer_mean": 1.17,
+    "rho_answer_med": 1.14,
+    "rho_mid_mean": 1.19
+  }
+}

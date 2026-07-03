@@ -1,0 +1,19 @@
+
+== haltsup seed0 ==
+   tau=0.5 | unseen-k: oracle=0.979 learned=0.0 conf=0.0
+
+== haltsup seed1 ==
+   tau=0.5 | unseen-k: oracle=0.769 learned=0.0 conf=0.0
+  >>> haltsup unseen-k means: {'oracle': 0.874, 'learned': 0.0, 'conf': 0.0}
+
+== emergent seed0 ==
+   tau=0.9 | unseen-k: oracle=0.001 learned=0.001 conf=0.0
+
+== emergent seed1 ==
+   tau=0.5 | unseen-k: oracle=0.016 learned=0.0 conf=0.0
+  >>> emergent unseen-k means: {'oracle': 0.009, 'learned': 0.001, 'conf': 0.0}
+
+=== verdict (unseen k>8 mean acc) ===
+  haltsup    oracle=0.874  learned-gate=0.0  confidence=0.0
+  emergent   oracle=0.009  learned-gate=0.001  confidence=0.0
+saved results/emergent/emergent.json

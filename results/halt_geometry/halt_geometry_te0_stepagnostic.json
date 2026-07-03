@@ -1,0 +1,64 @@
+{
+  "sink_content": {
+    "kind": "content-detectable",
+    "halt_lambda": {
+      "n": 30621,
+      "sir_eig": [
+        0.4373,
+        0.0901,
+        0.0189,
+        0.0155
+      ],
+      "sir_PR": 2.03,
+      "sir_eig2_over1": 0.206,
+      "save1_over_sir1": 1.57,
+      "R2_dim1": 0.368,
+      "R2_dim2": 0.375
+    },
+    "remaining_depth": {
+      "n": 22528,
+      "sir_eig": [
+        0.4296,
+        0.1225,
+        0.081,
+        0.028
+      ],
+      "sir_PR": 2.67,
+      "sir_eig2_over1": 0.285,
+      "save1_over_sir1": 3.59,
+      "R2_dim1": 0.345,
+      "R2_dim2": 0.352
+    }
+  },
+  "iperm_count": {
+    "kind": "count-defined",
+    "halt_lambda": {
+      "n": 25744,
+      "sir_eig": [
+        0.5418,
+        0.0734,
+        0.0489,
+        0.028
+      ],
+      "sir_PR": 2.15,
+      "sir_eig2_over1": 0.136,
+      "save1_over_sir1": 1.17,
+      "R2_dim1": 0.503,
+      "R2_dim2": 0.507
+    },
+    "remaining_depth": {
+      "n": 22528,
+      "sir_eig": [
+        0.4059,
+        0.1266,
+        0.0909,
+        0.0166
+      ],
+      "sir_PR": 2.71,
+      "sir_eig2_over1": 0.312,
+      "save1_over_sir1": 5.59,
+      "R2_dim1": 0.328,
+      "R2_dim2": 0.335
+    }
+  }
+}

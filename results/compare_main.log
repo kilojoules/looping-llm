@@ -1,0 +1,219 @@
+
+===== vanilla (seed 0) params=1212K view=latent =====
+   step     0 loss 3.867 kcur=1 acc {1: 0.0, 4: 0.0, 6: 0.0} steps {1: 6.0, 4: 6.0, 6: 6.0} (1s)
+   step   625 loss 0.755 kcur=3 acc {1: 1.0, 4: 0.008, 6: 0.006} steps {1: 6.0, 4: 6.0, 6: 6.0} (77s)
+   step  1250 loss 1.086 kcur=6 acc {1: 1.0, 4: 0.215, 6: 0.207} steps {1: 6.0, 4: 6.0, 6: 6.0} (152s)
+   step  1875 loss 0.943 kcur=6 acc {1: 1.0, 4: 0.281, 6: 0.242} steps {1: 6.0, 4: 6.0, 6: 6.0} (228s)
+   step  2500 loss 0.945 kcur=6 acc {1: 1.0, 4: 0.299, 6: 0.232} steps {1: 6.0, 4: 6.0, 6: 6.0} (304s)
+   [vanilla seed0] 307s acc={1: 1.0, 2: 0.997, 3: 0.677, 4: 0.288, 5: 0.229, 6: 0.241, 8: 0.0, 10: 0.021, 12: 0.122}
+   FINAL vanilla: {'1': 1.0, '2': 0.997, '3': 0.677, '4': 0.288, '5': 0.229, '6': 0.241, '8': 0.0, '10': 0.021, '12': 0.122}
+
+===== refine (seed 0) params=419K view=refine =====
+   step     0 loss 3.903 kcur=1 acc {1: 0.0, 4: 0.0, 6: 0.0} steps {1: 8.0, 4: 8.0, 6: 8.0} (47s)
+   step   625 loss 0.582 kcur=3 acc {1: 0.107, 4: 0.141, 6: 0.131} steps {1: 8.0, 4: 8.0, 6: 8.0} (244s)
+   step  1250 loss 0.560 kcur=6 acc {1: 0.35, 4: 0.375, 6: 0.248} steps {1: 8.0, 4: 8.0, 6: 8.0} (417s)
+   step  1875 loss 0.356 kcur=6 acc {1: 0.443, 4: 0.346, 6: 0.223} steps {1: 8.0, 4: 8.0, 6: 8.0} (570s)
+   step  2500 loss 0.406 kcur=6 acc {1: 0.445, 4: 0.363, 6: 0.229} steps {1: 8.0, 4: 8.0, 6: 8.0} (739s)
+   [refine seed0] 1189s acc={1: 0.443, 2: 0.345, 3: 0.247, 4: 0.252, 5: 0.139, 6: 0.243, 8: 0.076, 10: 0.136, 12: 0.129}
+   FINAL refine: {'1': 0.443, '2': 0.345, '3': 0.247, '4': 0.252, '5': 0.139, '6': 0.243, '8': 0.076, '10': 0.136, '12': 0.129}
+
+===== cot (seed 0) params=1212K view=cot =====
+   step     0 loss 4.014 kcur=1 acc {1: 0.0, 4: 0.0, 6: 0.0} steps {1: 34.0, 4: 34.0, 6: 34.0} (12s)
+   step   625 loss 0.009 kcur=3 acc {1: 0.988, 4: 0.008, 6: 0.002} steps {1: 1.0, 4: 2.02, 6: 1.65} (105s)
+   step  1250 loss 0.001 kcur=6 acc {1: 1.0, 4: 1.0, 6: 1.0} steps {1: 1.0, 4: 4.0, 6: 6.0} (200s)
+   step  1875 loss 0.000 kcur=6 acc {1: 1.0, 4: 1.0, 6: 1.0} steps {1: 1.0, 4: 4.0, 6: 6.0} (292s)
+   step  2500 loss 0.000 kcur=6 acc {1: 1.0, 4: 1.0, 6: 1.0} steps {1: 1.0, 4: 4.0, 6: 6.0} (383s)
+   [cot seed0] 387s acc={1: 1.0, 2: 1.0, 3: 1.0, 4: 1.0, 5: 1.0, 6: 1.0, 8: 0.0, 10: 0.0, 12: 1.0}
+   FINAL cot: {'1': 1.0, '2': 1.0, '3': 1.0, '4': 1.0, '5': 1.0, '6': 1.0, '8': 0.0, '10': 0.0, '12': 1.0}
+
+===== recurrent (seed 0) params=476K view=latent =====
+   step     0 loss 4.987 kcur=1 acc {1: 0.0, 4: 0.0, 6: 0.0} steps {1: 5.8, 4: 5.81, 6: 5.8} (2s)
+   step   625 loss 0.041 kcur=3 acc {1: 1.0, 4: 0.0, 6: 0.0} steps {1: 1.02, 4: 2.41, 6: 2.23} (174s)
+   step  1250 loss 0.076 kcur=6 acc {1: 1.0, 4: 0.988, 6: 0.998} steps {1: 1.01, 4: 4.26, 6: 5.74} (374s)
+   step  1875 loss 0.030 kcur=6 acc {1: 1.0, 4: 1.0, 6: 1.0} steps {1: 1.0, 4: 4.04, 6: 5.97} (583s)
+   step  2500 loss 0.030 kcur=6 acc {1: 1.0, 4: 1.0, 6: 1.0} steps {1: 1.0, 4: 4.04, 6: 5.98} (798s)
+   [recurrent seed0] 802s acc={1: 1.0, 2: 1.0, 3: 1.0, 4: 1.0, 5: 1.0, 6: 1.0, 8: 0.0, 10: 0.0, 12: 1.0}
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+   FINAL recurrent: {'1': 1.0, '2': 1.0, '3': 1.0, '4': 1.0, '5': 1.0, '6': 1.0, '8': 0.0, '10': 0.0, '12': 1.0}
+
+===== recurrent_ao (seed 0) params=476K view=latent =====
+   step     0 loss 3.839 kcur=1 acc {1: 0.0, 4: 0.0, 6: 0.0} steps {1: 5.81, 4: 5.81, 6: 5.8} (1s)
+   step   625 loss 1.280 kcur=3 acc {1: 1.0, 4: 0.107, 6: 0.104} steps {1: 4.15, 4: 3.45, 6: 3.54} (153s)
+   step  1250 loss 1.259 kcur=6 acc {1: 1.0, 4: 0.189, 6: 0.178} steps {1: 3.39, 4: 3.53, 6: 3.26} (305s)
+   step  1875 loss 1.086 kcur=6 acc {1: 1.0, 4: 0.23, 6: 0.219} steps {1: 3.15, 4: 4.59, 6: 3.87} (455s)
+   step  2500 loss 1.103 kcur=6 acc {1: 1.0, 4: 0.273, 6: 0.201} steps {1: 3.26, 4: 4.89, 6: 4.09} (606s)
+   [recurrent_ao seed0] 610s acc={1: 1.0, 2: 0.911, 3: 0.447, 4: 0.256, 5: 0.222, 6: 0.22, 8: 0.0, 10: 0.354, 12: 0.128}
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/Users/julianquick/miniconda3/lib/python3.9/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+   FINAL recurrent_ao: {'1': 1.0, '2': 0.911, '3': 0.447, '4': 0.256, '5': 0.222, '6': 0.22, '8': 0.0, '10': 0.354, '12': 0.128}
+
+===== deq (seed 0) params=419K view=latent =====
+   step     0 loss 3.837 kcur=1 acc {1: 0.031, 4: 0.027, 6: 0.068} steps {1: 15.0, 4: 15.0, 6: 15.0} (4s)
+   step   625 loss 2.097 kcur=3 acc {1: 0.141, 4: 0.094, 6: 0.141} steps {1: 5.0, 4: 5.0, 6: 5.0} (91s)
+   step  1250 loss 2.082 kcur=6 acc {1: 0.123, 4: 0.119, 6: 0.115} steps {1: 5.0, 4: 5.0, 6: 5.0} (175s)
+   step  1875 loss 2.078 kcur=6 acc {1: 0.111, 4: 0.143, 6: 0.115} steps {1: 5.0, 4: 5.0, 6: 5.0} (255s)
+   step  2500 loss 2.079 kcur=6 acc {1: 0.123, 4: 0.119, 6: 0.115} steps {1: 5.0, 4: 5.0, 6: 5.0} (334s)
+   [deq seed0] 336s acc={1: 0.128, 2: 0.13, 3: 0.115, 4: 0.103, 5: 0.108, 6: 0.113, 8: 0.111, 10: 0.124, 12: 0.113}
+   FINAL deq: {'1': 0.128, '2': 0.13, '3': 0.115, '4': 0.103, '5': 0.108, '6': 0.113, '8': 0.111, '10': 0.124, '12': 0.113}
+
+| variant | params | k=1 | k=2 | k=3 | k=4 | k=5 | k=6 | k=8 | k=10 | k=12 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| vanilla | 1212K | 1.00 | 1.00 | 0.68 | 0.29 | 0.23 | 0.24 | 0.00 | 0.02 | 0.12 |
+| refine | 419K | 0.44 | 0.34 | 0.25 | 0.25 | 0.14 | 0.24 | 0.08 | 0.14 | 0.13 |
+| cot | 1212K | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 1.00 |
+| recurrent_oracle | 476K | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 0.95 | 0.37 |
+| recurrent | 476K | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 1.00 |
+| recurrent_ao_oracle | 476K | 1.00 | 0.65 | 0.37 | 0.23 | 0.23 | 0.19 | 0.00 | 0.41 | 0.09 |
+| recurrent_ao | 476K | 1.00 | 0.91 | 0.45 | 0.26 | 0.22 | 0.22 | 0.00 | 0.35 | 0.13 |
+| deq | 419K | 0.13 | 0.13 | 0.12 | 0.10 | 0.11 | 0.11 | 0.11 | 0.12 | 0.11 |
+
+saved results/main/compare.json + figures

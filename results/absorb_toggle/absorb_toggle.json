@@ -1,0 +1,234 @@
+{
+  "absorb_False": {
+    "0": {
+      "1": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 0.099
+      },
+      "2": {
+        "learned": 1.0,
+        "content": 0.026,
+        "convergence": 0.055
+      },
+      "3": {
+        "learned": 1.0,
+        "content": 0.208,
+        "convergence": 0.07
+      },
+      "4": {
+        "learned": 1.0,
+        "content": 0.753,
+        "convergence": 0.07
+      },
+      "5": {
+        "learned": 1.0,
+        "content": 0.174,
+        "convergence": 0.044
+      },
+      "6": {
+        "learned": 1.0,
+        "content": 0.0,
+        "convergence": 0.07
+      },
+      "7": {
+        "learned": 0.0,
+        "content": 0.0,
+        "convergence": 0.06
+      },
+      "8": {
+        "learned": 0.0,
+        "content": 0.0,
+        "convergence": 0.062
+      },
+      "9": {
+        "learned": 0.0,
+        "content": 0.0,
+        "convergence": 0.062
+      },
+      "10": {
+        "learned": 0.0,
+        "content": 0.0,
+        "convergence": 0.112
+      },
+      "11": {
+        "learned": 0.0,
+        "content": 0.0,
+        "convergence": 0.13
+      }
+    },
+    "1": {
+      "1": {
+        "learned": 1.0,
+        "content": 0.859,
+        "convergence": 0.076
+      },
+      "2": {
+        "learned": 1.0,
+        "content": 0.016,
+        "convergence": 0.062
+      },
+      "3": {
+        "learned": 1.0,
+        "content": 0.276,
+        "convergence": 0.055
+      },
+      "4": {
+        "learned": 1.0,
+        "content": 0.708,
+        "convergence": 0.094
+      },
+      "5": {
+        "learned": 1.0,
+        "content": 0.096,
+        "convergence": 0.055
+      },
+      "6": {
+        "learned": 1.0,
+        "content": 0.008,
+        "convergence": 0.06
+      },
+      "7": {
+        "learned": 0.0,
+        "content": 0.003,
+        "convergence": 0.065
+      },
+      "8": {
+        "learned": 0.0,
+        "content": 0.0,
+        "convergence": 0.096
+      },
+      "9": {
+        "learned": 0.0,
+        "content": 0.0,
+        "convergence": 0.109
+      },
+      "10": {
+        "learned": 0.0,
+        "content": 0.0,
+        "convergence": 0.057
+      },
+      "11": {
+        "learned": 0.0,
+        "content": 0.0,
+        "convergence": 0.107
+      }
+    }
+  },
+  "absorb_True": {
+    "0": {
+      "1": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 0.984
+      },
+      "2": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 0.992
+      },
+      "3": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 1.0
+      },
+      "4": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 1.0
+      },
+      "5": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 1.0
+      },
+      "6": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 0.997
+      },
+      "7": {
+        "learned": 0.451,
+        "content": 0.997,
+        "convergence": 0.969
+      },
+      "8": {
+        "learned": 0.438,
+        "content": 0.992,
+        "convergence": 0.948
+      },
+      "9": {
+        "learned": 0.359,
+        "content": 0.987,
+        "convergence": 0.961
+      },
+      "10": {
+        "learned": 0.438,
+        "content": 0.979,
+        "convergence": 0.938
+      },
+      "11": {
+        "learned": 0.323,
+        "content": 0.906,
+        "convergence": 0.927
+      }
+    },
+    "1": {
+      "1": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 0.607
+      },
+      "2": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 0.953
+      },
+      "3": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 0.974
+      },
+      "4": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 0.979
+      },
+      "5": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 0.99
+      },
+      "6": {
+        "learned": 1.0,
+        "content": 1.0,
+        "convergence": 0.995
+      },
+      "7": {
+        "learned": 0.888,
+        "content": 0.174,
+        "convergence": 0.948
+      },
+      "8": {
+        "learned": 0.578,
+        "content": 0.279,
+        "convergence": 0.914
+      },
+      "9": {
+        "learned": 0.82,
+        "content": 0.234,
+        "convergence": 0.974
+      },
+      "10": {
+        "learned": 0.654,
+        "content": 0.25,
+        "convergence": 0.919
+      },
+      "11": {
+        "learned": 0.589,
+        "content": 0.19,
+        "convergence": 0.94
+      }
+    }
+  }
+}

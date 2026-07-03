@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "S": 8,
+    "k_target": 6,
+    "seeds": [
+      0,
+      1
+    ],
+    "steps": 2500,
+    "log2_S": 3.0,
+    "bwidths": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8",
+      "16",
+      "None"
+    ]
+  },
+  "cot_ref": {
+    "indist_acc": 1.0,
+    "unseen_acc": 0.0,
+    "note": "discrete S-way token recovers s_t exactly (partial-decodability ~1.0 by construction)"
+  },
+  "loop_sweep": {
+    "1": {
+      "agg": {
+        "indist_oracle": 0.129,
+        "unseen_oracle": 0.121,
+        "probe_s_t": 0.134
+      },
+      "per_seed": [
+        {
+          "params": 482817,
+          "indist_oracle": 0.128,
+          "unseen_oracle": 0.115,
+          "probe_s_t": 0.127
+        },
+        {
+          "params": 482817,
+          "indist_oracle": 0.129,
+          "unseen_oracle": 0.127,
+          "probe_s_t": 0.141
+        }
+      ]
+    },
+    "2": {
+      "agg": {
+        "indist_oracle": 0.179,
+        "unseen_oracle": 0.099,
+        "probe_s_t": 0.184
+      },
+      "per_seed": [
+        {
+          "params": 483073,
+          "indist_oracle": 0.187,
+          "unseen_oracle": 0.112,
+          "probe_s_t": 0.196
+        },
+        {
+          "params": 483073,
+          "indist_oracle": 0.171,
+          "unseen_oracle": 0.085,
+          "probe_s_t": 0.172
+        }
+      ]
+    },
+    "3": {
+      "agg": {
+        "indist_oracle": 0.723,
+        "unseen_oracle": 0.498,
+        "probe_s_t": 0.732
+      },
+      "per_seed": [
+        {
+          "params": 483329,
+          "indist_oracle": 0.445,
+          "unseen_oracle": 0.11,
+          "probe_s_t": 0.464
+        },
+        {
+          "params": 483329,
+          "indist_oracle": 1.0,
+          "unseen_oracle": 0.887,
+          "probe_s_t": 1.0
+        }
+      ]
+    },
+    "4": {
+      "agg": {
+        "indist_oracle": 1.0,
+        "unseen_oracle": 0.896,
+        "probe_s_t": 1.0
+      },
+      "per_seed": [
+        {
+          "params": 483585,
+          "indist_oracle": 1.0,
+          "unseen_oracle": 0.909,
+          "probe_s_t": 1.0
+        },
+        {
+          "params": 483585,
+          "indist_oracle": 1.0,
+          "unseen_oracle": 0.883,
+          "probe_s_t": 1.0
+        }
+      ]
+    },
+    "8": {
+      "agg": {
+        "indist_oracle": 1.0,
+        "unseen_oracle": 0.903,
+        "probe_s_t": 1.0
+      },
+      "per_seed": [
+        {
+          "params": 484609,
+          "indist_oracle": 1.0,
+          "unseen_oracle": 0.916,
+          "probe_s_t": 1.0
+        },
+        {
+          "params": 484609,
+          "indist_oracle": 1.0,
+          "unseen_oracle": 0.889,
+          "probe_s_t": 1.0
+        }
+      ]
+    },
+    "16": {
+      "agg": {
+        "indist_oracle": 1.0,
+        "unseen_oracle": 0.748,
+        "probe_s_t": 0.998
+      },
+      "per_seed": [
+        {
+          "params": 486657,
+          "indist_oracle": 0.999,
+          "unseen_oracle": 0.641,
+          "probe_s_t": 0.996
+        },
+        {
+          "params": 486657,
+          "indist_oracle": 1.0,
+          "unseen_oracle": 0.855,
+          "probe_s_t": 1.0
+        }
+      ]
+    },
+    "None": {
+      "agg": {
+        "indist_oracle": 1.0,
+        "unseen_oracle": 0.893,
+        "probe_s_t": 1.0
+      },
+      "per_seed": [
+        {
+          "params": 482561,
+          "indist_oracle": 1.0,
+          "unseen_oracle": 0.843,
+          "probe_s_t": 1.0
+        },
+        {
+          "params": 482561,
+          "indist_oracle": 1.0,
+          "unseen_oracle": 0.944,
+          "probe_s_t": 1.0
+        }
+      ]
+    }
+  }
+}

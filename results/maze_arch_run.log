@@ -1,0 +1,99 @@
+  rec2 seed0 N= 9: exact best=1.00 learned=1.00 conv=0.99 fixed4=0.94 | conv_step=2.9 (path~18.9)
+  rec2 seed0 N=15: exact best=0.88 learned=0.84 conv=0.76 fixed4=0.15 | conv_step=7.3 (path~50.8)
+  rec2 seed0 N=21: exact best=0.23 learned=0.16 conv=0.09 fixed4=0.02 | conv_step=11.8 (path~92.8)
+  rec2 seed0 N=27: exact best=0.00 learned=0.00 conv=0.00 fixed4=0.00 | conv_step=16.2 (path~150.5)
+  -> rec2 seed0 done (2175s)
+
+  rec2 seed1 N= 9: exact best=1.00 learned=1.00 conv=1.00 fixed4=0.98 | conv_step=2.7 (path~18.9)
+  rec2 seed1 N=15: exact best=0.92 learned=0.84 conv=0.72 fixed4=0.18 | conv_step=7.7 (path~50.8)
+  rec2 seed1 N=21: exact best=0.19 learned=0.09 conv=0.11 fixed4=0.02 | conv_step=14.5 (path~92.8)
+  rec2 seed1 N=27: exact best=0.00 learned=0.00 conv=0.00 fixed4=0.00 | conv_step=20.4 (path~150.5)
+  -> rec2 seed1 done (2340s)
+
+  rec2 seed2 N= 9: exact best=1.00 learned=1.00 conv=0.98 fixed4=0.86 | conv_step=2.9 (path~18.9)
+  rec2 seed2 N=15: exact best=0.95 learned=0.80 conv=0.64 fixed4=0.14 | conv_step=8.0 (path~50.8)
+  rec2 seed2 N=21: exact best=0.30 learned=0.19 conv=0.19 fixed4=0.00 | conv_step=14.0 (path~92.8)
+  rec2 seed2 N=27: exact best=0.00 learned=0.00 conv=0.00 fixed4=0.00 | conv_step=19.6 (path~150.5)
+  -> rec2 seed2 done (2228s)
+
+  rec1 seed0 N= 9: exact best=1.00 learned=0.99 conv=0.59 fixed8=0.69 | conv_step=5.2 (path~18.9)
+  rec1 seed0 N=15: exact best=0.83 learned=0.69 conv=0.24 fixed8=0.02 | conv_step=12.8 (path~50.8)
+  rec1 seed0 N=21: exact best=0.17 learned=0.06 conv=0.00 fixed8=0.00 | conv_step=24.2 (path~92.8)
+  rec1 seed0 N=27: exact best=0.00 learned=0.00 conv=0.00 fixed8=0.00 | conv_step=43.8 (path~150.5)
+  -> rec1 seed0 done (2609s)
+
+  rec1 seed1 N= 9: exact best=1.00 learned=0.99 conv=0.69 fixed8=0.88 | conv_step=5.0 (path~18.9)
+  rec1 seed1 N=15: exact best=0.85 learned=0.54 conv=0.22 fixed8=0.06 | conv_step=13.0 (path~50.8)
+  rec1 seed1 N=21: exact best=0.20 learned=0.12 conv=0.09 fixed8=0.00 | conv_step=24.5 (path~92.8)
+  rec1 seed1 N=27: exact best=0.00 learned=0.00 conv=0.00 fixed8=0.00 | conv_step=32.9 (path~150.5)
+  -> rec1 seed1 done (1504s)
+
+  rec1 seed2 N= 9: exact best=1.00 learned=0.99 conv=0.61 fixed8=0.86 | conv_step=4.8 (path~18.9)
+  rec1 seed2 N=15: exact best=0.82 learned=0.68 conv=0.28 fixed8=0.06 | conv_step=12.5 (path~50.8)
+  rec1 seed2 N=21: exact best=0.19 learned=0.09 conv=0.08 fixed8=0.00 | conv_step=21.7 (path~92.8)
+  rec1 seed2 N=27: exact best=0.00 learned=0.00 conv=0.00 fixed8=0.00 | conv_step=27.2 (path~150.5)
+  -> rec1 seed2 done (2036s)
+
+  untied2 seed0 N= 9: exact best=1.00 learned=1.00 conv=0.98 fixed4=0.95 | conv_step=2.8 (path~18.9)
+  untied2 seed0 N=15: exact best=0.96 learned=0.91 conv=0.79 fixed4=0.06 | conv_step=8.1 (path~50.8)
+  untied2 seed0 N=21: exact best=0.25 learned=0.16 conv=0.11 fixed4=0.00 | conv_step=17.6 (path~92.8)
+  untied2 seed0 N=27: exact best=0.02 learned=0.00 conv=0.00 fixed4=0.00 | conv_step=28.7 (path~150.5)
+  -> untied2 seed0 done (4311s)
+
+  untied2 seed1 N= 9: exact best=1.00 learned=1.00 conv=0.98 fixed5=0.96 | conv_step=3.2 (path~18.9)
+  untied2 seed1 N=15: exact best=0.85 learned=0.72 conv=0.59 fixed5=0.14 | conv_step=9.2 (path~50.8)
+  untied2 seed1 N=21: exact best=0.22 learned=0.09 conv=0.06 fixed5=0.00 | conv_step=17.5 (path~92.8)
+  untied2 seed1 N=27: exact best=0.00 learned=0.00 conv=0.00 fixed5=0.00 | conv_step=23.0 (path~150.5)
+  -> untied2 seed1 done (4469s)
+
+  rec2_T12 seed0 N= 9: exact best=1.00 learned=1.00 conv=1.00 fixed3=0.92 | conv_step=2.2 (path~18.9)
+  rec2_T12 seed0 N=15: exact best=0.83 learned=0.75 conv=0.77 fixed3=0.14 | conv_step=6.4 (path~50.8)
+  rec2_T12 seed0 N=21: exact best=0.17 learned=0.08 conv=0.12 fixed3=0.02 | conv_step=20.4 (path~92.8)
+  rec2_T12 seed0 N=27: exact best=0.02 learned=0.00 conv=0.00 fixed3=0.00 | conv_step=34.0 (path~150.5)
+  -> rec2_T12 seed0 done (1377s)
+
+  rec2_T12 seed1 N= 9: exact best=1.00 learned=1.00 conv=1.00 fixed3=0.92 | conv_step=2.3 (path~18.9)
+  rec2_T12 seed1 N=15: exact best=0.82 learned=0.74 conv=0.70 fixed3=0.12 | conv_step=7.3 (path~50.8)
+  rec2_T12 seed1 N=21: exact best=0.09 learned=0.06 conv=0.05 fixed3=0.00 | conv_step=20.7 (path~92.8)
+  rec2_T12 seed1 N=27: exact best=0.00 learned=0.00 conv=0.00 fixed3=0.00 | conv_step=25.5 (path~150.5)
+  -> rec2_T12 seed1 done (1345s)
+
+  untied2_T12 seed0 N= 9: exact best=1.00 learned=1.00 conv=0.99 fixed4=0.94 | conv_step=2.4 (path~18.9)
+  untied2_T12 seed0 N=15: exact best=0.90 learned=0.88 conv=0.85 fixed4=0.22 | conv_step=7.7 (path~50.8)
+  untied2_T12 seed0 N=21: exact best=0.16 learned=0.11 conv=0.12 fixed4=0.02 | conv_step=30.8 (path~92.8)
+  untied2_T12 seed0 N=27: exact best=0.00 learned=0.00 conv=0.00 fixed4=0.00 | conv_step=60.1 (path~150.5)
+  -> untied2_T12 seed0 done (1374s)
+
+  untied2_T12 seed1 N= 9: exact best=1.00 learned=1.00 conv=0.99 fixed3=0.83 | conv_step=2.2 (path~18.9)
+  untied2_T12 seed1 N=15: exact best=0.90 learned=0.89 conv=0.85 fixed3=0.06 | conv_step=6.7 (path~50.8)
+  untied2_T12 seed1 N=21: exact best=0.22 learned=0.20 conv=0.16 fixed3=0.02 | conv_step=15.4 (path~92.8)
+  untied2_T12 seed1 N=27: exact best=0.00 learned=0.00 conv=0.00 fixed3=0.00 | conv_step=19.7 (path~150.5)
+  -> untied2_T12 seed1 done (1397s)
+
+
+=== CEILING (best) exact-match, mean over seeds, by architecture × size ===
+  arch         N=9    N=15   N=21   N=27     (#seeds)
+  rec2         1.00 0.91 0.24 0.00   (3)
+  rec1         1.00 0.84 0.19 0.00   (3)
+  untied2      1.00 0.91 0.23 0.01   (2)
+  rec2_T12     1.00 0.83 0.13 0.01   (2)
+  untied2_T12  1.00 0.90 0.19 0.00   (2)
+
+=== halt-mode exact-match at N=15 & 21 (learned vs convergence vs fixed), mean over seeds ===
+  rec2         N=15: learned=0.83 convergence=0.705 fixed=0.153 best=0.913
+  rec2         N=21: learned=0.146 convergence=0.13 fixed=0.011 best=0.24
+  rec1         N=15: learned=0.636 convergence=0.247 fixed=0.048 best=0.837
+  rec1         N=21: learned=0.094 convergence=0.057 fixed=0.0 best=0.188
+  untied2      N=15: learned=0.812 convergence=0.693 fixed=0.099 best=0.906
+  untied2      N=21: learned=0.125 convergence=0.085 fixed=0.0 best=0.234
+  rec2_T12     N=15: learned=0.745 convergence=0.734 fixed=0.125 best=0.828
+  rec2_T12     N=21: learned=0.07 convergence=0.086 fixed=0.008 best=0.133
+  untied2_T12  N=15: learned=0.88 convergence=0.854 fixed=0.141 best=0.896
+  untied2_T12  N=21: learned=0.156 convergence=0.141 fixed=0.016 best=0.188
+
+=== TYING test (matched trainT=12): does tied extrapolate where untied runs out? ===
+  N=9 (conv_step~2.2): tied rec2_T12=1.0  untied2_T12=1.0
+  N=15 (conv_step~6.4): tied rec2_T12=0.828  untied2_T12=0.896
+  N=21 (conv_step~20.4): tied rec2_T12=0.133  untied2_T12=0.188
+  N=27 (conv_step~34.0): tied rec2_T12=0.008  untied2_T12=0.0
+saved results/maze_arch/maze_arch.json

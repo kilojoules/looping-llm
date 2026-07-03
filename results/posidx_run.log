@@ -1,0 +1,18 @@
+
+=== iperm(reuse) (S=6, k<=5) ===
+  deep_all   : in-dist oracle=1.000  probe=1.000
+  deep_every2: in-dist oracle=1.000  probe=1.000
+  deep_first : in-dist oracle=1.000  probe=1.000
+  deep_last  : in-dist oracle=1.000  probe=1.000
+
+=== posidx(indexed) (S=6, k<=5) ===
+  deep_all   : in-dist oracle=0.171  probe=0.177
+  deep_every2: in-dist oracle=0.165  probe=0.175
+  deep_first : in-dist oracle=0.162  probe=0.180
+  deep_last  : in-dist oracle=0.162  probe=0.175
+
+=== one-anchor (deep_first) vs full (deep_all) — does sparse anchoring survive? ===
+  iperm(reuse)    : deep_all=1.00  deep_first=1.00  ->  survives (one anchor ~ full)
+  posidx(indexed) : deep_all=0.17  deep_first=0.16  ->  INCONCLUSIVE (deep_all didn't crystallize)
+  Expectation: iperm survives (operator-reuse); posidx breaks (each step a different map).
+saved results/posidx/posidx.json

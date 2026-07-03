@@ -1,0 +1,50 @@
+{
+  "sink_content": {
+    "kind": "content-detectable",
+    "n": 27588,
+    "sir_eig": [
+      0.3227,
+      0.0854,
+      0.0182,
+      0.0128,
+      0.0099
+    ],
+    "save_eig": [
+      0.5903,
+      0.5635,
+      0.552,
+      0.5155,
+      0.4566
+    ],
+    "sir_eig2_over1": 0.265,
+    "sir_PR": 2.34,
+    "save_PR": 105.11,
+    "save1_over_sir1": 1.83,
+    "halt_R2_dim1": 0.257,
+    "halt_R2_dim2": 0.268
+  },
+  "iperm_count": {
+    "kind": "count-defined",
+    "n": 29693,
+    "sir_eig": [
+      0.2994,
+      0.1664,
+      0.0712,
+      0.0392,
+      0.0256
+    ],
+    "save_eig": [
+      1.8413,
+      0.8022,
+      0.6688,
+      0.5485,
+      0.5027
+    ],
+    "sir_eig2_over1": 0.556,
+    "sir_PR": 3.79,
+    "save_PR": 83.62,
+    "save1_over_sir1": 6.15,
+    "halt_R2_dim1": 0.002,
+    "halt_R2_dim2": 0.142
+  }
+}

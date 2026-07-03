@@ -1,0 +1,466 @@
+{
+  "token_learned": {
+    "0": {
+      "1": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 1.0
+      },
+      "2": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 2.0
+      },
+      "3": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 3.0
+      },
+      "4": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 4.0
+      },
+      "5": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 5.0
+      },
+      "6": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 6.0
+      },
+      "7": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 5.0
+      },
+      "8": {
+        "gate": 0.0,
+        "oracle": 0.995,
+        "halt_step": 4.94
+      },
+      "9": {
+        "gate": 0.0,
+        "oracle": 0.974,
+        "halt_step": 4.15
+      },
+      "10": {
+        "gate": 0.0,
+        "oracle": 0.87,
+        "halt_step": 4.0
+      },
+      "11": {
+        "gate": 0.0,
+        "oracle": 0.664,
+        "halt_step": 4.0
+      }
+    },
+    "1": {
+      "1": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 1.0
+      },
+      "2": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 2.0
+      },
+      "3": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 3.0
+      },
+      "4": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 4.0
+      },
+      "5": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 5.0
+      },
+      "6": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 6.0
+      },
+      "7": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 5.87
+      },
+      "8": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 5.99
+      },
+      "9": {
+        "gate": 0.0,
+        "oracle": 0.992,
+        "halt_step": 6.0
+      },
+      "10": {
+        "gate": 0.0,
+        "oracle": 0.971,
+        "halt_step": 5.01
+      },
+      "11": {
+        "gate": 0.0,
+        "oracle": 0.865,
+        "halt_step": 4.94
+      }
+    }
+  },
+  "token_content": {
+    "0": {
+      "1": {
+        "gate": 0.393,
+        "oracle": 1.0,
+        "halt_step": 1.85
+      },
+      "2": {
+        "gate": 0.023,
+        "oracle": 1.0,
+        "halt_step": 3.65
+      },
+      "3": {
+        "gate": 0.341,
+        "oracle": 1.0,
+        "halt_step": 3.67
+      },
+      "4": {
+        "gate": 0.638,
+        "oracle": 1.0,
+        "halt_step": 3.66
+      },
+      "5": {
+        "gate": 0.026,
+        "oracle": 1.0,
+        "halt_step": 3.59
+      },
+      "6": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 3.74
+      },
+      "7": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 3.63
+      },
+      "8": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 3.65
+      },
+      "9": {
+        "gate": 0.0,
+        "oracle": 0.997,
+        "halt_step": 3.64
+      },
+      "10": {
+        "gate": 0.0,
+        "oracle": 0.99,
+        "halt_step": 3.68
+      },
+      "11": {
+        "gate": 0.0,
+        "oracle": 0.964,
+        "halt_step": 3.71
+      }
+    },
+    "1": {
+      "1": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 1.0
+      },
+      "2": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 3.93
+      },
+      "3": {
+        "gate": 0.096,
+        "oracle": 1.0,
+        "halt_step": 3.96
+      },
+      "4": {
+        "gate": 0.818,
+        "oracle": 1.0,
+        "halt_step": 3.95
+      },
+      "5": {
+        "gate": 0.109,
+        "oracle": 1.0,
+        "halt_step": 4.03
+      },
+      "6": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 4.1
+      },
+      "7": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 3.99
+      },
+      "8": {
+        "gate": 0.0,
+        "oracle": 0.997,
+        "halt_step": 3.92
+      },
+      "9": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 3.94
+      },
+      "10": {
+        "gate": 0.0,
+        "oracle": 0.979,
+        "halt_step": 3.92
+      },
+      "11": {
+        "gate": 0.0,
+        "oracle": 0.891,
+        "halt_step": 3.98
+      }
+    }
+  },
+  "unary_content": {
+    "0": {
+      "1": {
+        "gate": 0.964,
+        "oracle": 1.0,
+        "halt_step": 1.04
+      },
+      "2": {
+        "gate": 0.891,
+        "oracle": 1.0,
+        "halt_step": 2.03
+      },
+      "3": {
+        "gate": 0.852,
+        "oracle": 1.0,
+        "halt_step": 3.05
+      },
+      "4": {
+        "gate": 0.904,
+        "oracle": 1.0,
+        "halt_step": 3.99
+      },
+      "5": {
+        "gate": 0.768,
+        "oracle": 1.0,
+        "halt_step": 4.89
+      },
+      "6": {
+        "gate": 0.661,
+        "oracle": 1.0,
+        "halt_step": 6.0
+      },
+      "7": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 4.54
+      },
+      "8": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 4.64
+      },
+      "9": {
+        "gate": 0.0,
+        "oracle": 0.953,
+        "halt_step": 4.39
+      },
+      "10": {
+        "gate": 0.0,
+        "oracle": 0.805,
+        "halt_step": 4.68
+      },
+      "11": {
+        "gate": 0.0,
+        "oracle": 0.479,
+        "halt_step": 4.83
+      }
+    },
+    "1": {
+      "1": {
+        "gate": 0.995,
+        "oracle": 1.0,
+        "halt_step": 1.01
+      },
+      "2": {
+        "gate": 0.938,
+        "oracle": 1.0,
+        "halt_step": 2.05
+      },
+      "3": {
+        "gate": 0.93,
+        "oracle": 1.0,
+        "halt_step": 3.02
+      },
+      "4": {
+        "gate": 0.948,
+        "oracle": 1.0,
+        "halt_step": 3.97
+      },
+      "5": {
+        "gate": 0.885,
+        "oracle": 1.0,
+        "halt_step": 4.97
+      },
+      "6": {
+        "gate": 0.75,
+        "oracle": 1.0,
+        "halt_step": 5.97
+      },
+      "7": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 3.48
+      },
+      "8": {
+        "gate": 0.0,
+        "oracle": 0.992,
+        "halt_step": 3.9
+      },
+      "9": {
+        "gate": 0.0,
+        "oracle": 0.964,
+        "halt_step": 3.27
+      },
+      "10": {
+        "gate": 0.0,
+        "oracle": 0.812,
+        "halt_step": 3.59
+      },
+      "11": {
+        "gate": 0.0,
+        "oracle": 0.427,
+        "halt_step": 3.94
+      }
+    }
+  },
+  "countdown_content": {
+    "0": {
+      "1": {
+        "gate": 1.0,
+        "oracle": 1.0,
+        "halt_step": 1.0
+      },
+      "2": {
+        "gate": 0.857,
+        "oracle": 1.0,
+        "halt_step": 2.14
+      },
+      "3": {
+        "gate": 0.768,
+        "oracle": 1.0,
+        "halt_step": 3.0
+      },
+      "4": {
+        "gate": 0.714,
+        "oracle": 1.0,
+        "halt_step": 4.18
+      },
+      "5": {
+        "gate": 0.659,
+        "oracle": 1.0,
+        "halt_step": 4.91
+      },
+      "6": {
+        "gate": 0.536,
+        "oracle": 1.0,
+        "halt_step": 5.61
+      },
+      "7": {
+        "gate": 0.039,
+        "oracle": 1.0,
+        "halt_step": 5.48
+      },
+      "8": {
+        "gate": 0.0,
+        "oracle": 1.0,
+        "halt_step": 5.24
+      },
+      "9": {
+        "gate": 0.003,
+        "oracle": 0.992,
+        "halt_step": 5.07
+      },
+      "10": {
+        "gate": 0.0,
+        "oracle": 0.979,
+        "halt_step": 5.05
+      },
+      "11": {
+        "gate": 0.003,
+        "oracle": 0.818,
+        "halt_step": 4.96
+      }
+    },
+    "1": {
+      "1": {
+        "gate": 0.995,
+        "oracle": 1.0,
+        "halt_step": 1.01
+      },
+      "2": {
+        "gate": 0.802,
+        "oracle": 1.0,
+        "halt_step": 2.18
+      },
+      "3": {
+        "gate": 0.599,
+        "oracle": 1.0,
+        "halt_step": 3.3
+      },
+      "4": {
+        "gate": 0.581,
+        "oracle": 1.0,
+        "halt_step": 4.16
+      },
+      "5": {
+        "gate": 0.518,
+        "oracle": 1.0,
+        "halt_step": 4.57
+      },
+      "6": {
+        "gate": 0.391,
+        "oracle": 1.0,
+        "halt_step": 5.41
+      },
+      "7": {
+        "gate": 0.07,
+        "oracle": 1.0,
+        "halt_step": 5.68
+      },
+      "8": {
+        "gate": 0.0,
+        "oracle": 0.995,
+        "halt_step": 5.39
+      },
+      "9": {
+        "gate": 0.0,
+        "oracle": 0.958,
+        "halt_step": 5.48
+      },
+      "10": {
+        "gate": 0.0,
+        "oracle": 0.799,
+        "halt_step": 5.7
+      },
+      "11": {
+        "gate": 0.023,
+        "oracle": 0.411,
+        "halt_step": 5.58
+      }
+    }
+  }
+}

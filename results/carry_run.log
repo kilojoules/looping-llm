@@ -1,0 +1,19 @@
+
+=== S=8 (log2 S=3.0) ===
+  decode-only  b=2   : in-dist oracle=0.207
+  decode-only  b=3   : in-dist oracle=0.311
+  decode-only  b=4   : in-dist oracle=0.847
+  decode-only  b=6   : in-dist oracle=1.000
+  decode-only  b=None: in-dist oracle=1.000
+  >> decode-only  recovers by b=6 (full=1.0, log2 S=3.0)
+  carry+decode b=2   : in-dist oracle=0.209
+  carry+decode b=3   : in-dist oracle=0.314
+  carry+decode b=4   : in-dist oracle=0.317
+  carry+decode b=6   : in-dist oracle=1.000
+  carry+decode b=None: in-dist oracle=1.000
+  >> carry+decode recovers by b=6 (full=1.0, log2 S=3.0)
+
+=== decode vs carry crossover (b where in-dist recovers; compare to log2 S) ===
+  S=8 (log2=3.0): decode recovers b=6, carry recovers b=6
+  Read: carry_b > decode_b => the inter-step carry is the tighter bottleneck; carry_b≈decode_b≈log2 S => same floor.
+saved results/carry_bottleneck/carry_bottleneck.json

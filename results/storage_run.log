@@ -1,0 +1,12 @@
+STORAGE (kv-recall), acc per N:
+  recurrent(loop): mean 0.533  per-N {2: 1.0, 4: 0.529, 8: 0.492, 12: 0.357, 16: 0.287}
+  vanilla:         mean 0.526  per-N {2: 1.0, 4: 0.746, 8: 0.377, 12: 0.225, 16: 0.283}
+
+MANIPULATION (iperm), acc per k:
+  recurrent(loop, oracle@k): mean 1.0  per-k {1: 1.0, 2: 1.0, 3: 1.0, 4: 1.0, 5: 1.0, 6: 1.0}
+  vanilla:                   mean 0.61  per-k {1: 1.0, 2: 1.0, 3: 0.828, 4: 0.309, 5: 0.285, 6: 0.236}
+
+=== loop−vanilla advantage:  manipulation(iperm)=0.39   storage(recall)=0.007 ===
+VERDICT: looping helps MANIPULATION (iperm) but NOT STORAGE (recall) -> a depth/manipulation mechanism, not memory
+  (recall decays with N for both => storage is capacity-limited, not fixable by iteration)
+saved results/storage/storage.json

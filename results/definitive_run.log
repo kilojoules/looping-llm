@@ -1,0 +1,158 @@
+definitive matrix | seeds=[0, 1, 2] tasks=['iterperm', 's5', 'parity'] device=mps
+  [iterperm/vanilla/s0 416s] trained=0.257 unseen=0.084
+  [iterperm/vanilla/s1 418s] trained=0.216 unseen=0.081
+  [iterperm/vanilla/s2 407s] trained=0.224 unseen=0.106
+  [iterperm/rec_learned/s0 1388s] trained=0.942 unseen=0.011 | unseen oracle=0.851
+  [iterperm/rec_learned/s1 1362s] trained=1.0 unseen=0.0 | unseen oracle=1.0
+  [iterperm/rec_learned/s2 1475s] trained=1.0 unseen=0.0 | unseen oracle=1.0
+  [iterperm/rec_functional/s0 1582s] trained=1.0 unseen=0.0 | unseen oracle=1.0
+  [iterperm/rec_functional/s1 1443s] trained=0.915 unseen=0.042 | unseen oracle=0.624
+definitive matrix | seeds=[0, 1, 2] tasks=['iterperm', 's5', 'parity'] device=mps
+  [iterperm/vanilla/s0] FAILED
+Traceback (most recent call last):
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in main
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in <listcomp>
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+KeyError: 1
+
+  [iterperm/vanilla/s1] FAILED
+Traceback (most recent call last):
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in main
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in <listcomp>
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+KeyError: 1
+
+  [iterperm/vanilla/s2] FAILED
+Traceback (most recent call last):
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in main
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in <listcomp>
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+KeyError: 1
+
+  [iterperm/rec_learned/s0] FAILED
+Traceback (most recent call last):
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in main
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in <listcomp>
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+KeyError: 1
+
+  [iterperm/rec_learned/s1] FAILED
+Traceback (most recent call last):
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in main
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in <listcomp>
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+KeyError: 1
+
+  [iterperm/rec_learned/s2] FAILED
+Traceback (most recent call last):
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in main
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in <listcomp>
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+KeyError: 1
+
+  [iterperm/rec_functional/s0] FAILED
+Traceback (most recent call last):
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in main
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in <listcomp>
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+KeyError: 1
+
+  [iterperm/rec_functional/s1] FAILED
+Traceback (most recent call last):
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in main
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+  File "/Users/julianquick/scratch/looping-llm/scripts/definitive.py", line 121, in <listcomp>
+    tr = round(float(np.mean([acc[k] for k in range(1, spec["k_target"] + 1)])), 3)
+KeyError: 1
+
+definitive matrix | seeds=[0, 1, 2] tasks=['iterperm', 's5', 'parity'] device=mps
+  [iterperm/vanilla/s0 cache] trained=0.257 unseen=0.084
+  [iterperm/vanilla/s1 cache] trained=0.216 unseen=0.081
+  [iterperm/vanilla/s2 cache] trained=0.224 unseen=0.106
+  [iterperm/rec_learned/s0 cache] trained=0.942 unseen=0.011 | unseen oracle=0.851
+  [iterperm/rec_learned/s1 cache] trained=1.0 unseen=0.0 | unseen oracle=1.0
+  [iterperm/rec_learned/s2 cache] trained=1.0 unseen=0.0 | unseen oracle=1.0
+  [iterperm/rec_functional/s0 cache] trained=1.0 unseen=0.0 | unseen oracle=1.0
+  [iterperm/rec_functional/s1 cache] trained=0.915 unseen=0.042 | unseen oracle=0.624
+  [iterperm/rec_functional/s2 1201s] trained=1.0 unseen=0.0 | unseen oracle=0.995
+  [iterperm/rec_struct/s0 1065s] trained=0.125 unseen=0.011 | unseen oracle=0.862
+  [iterperm/rec_struct/s1 1260s] trained=0.125 unseen=0.0 | unseen oracle=1.0
+  [iterperm/rec_struct/s2 1090s] trained=0.125 unseen=0.0 | unseen oracle=0.997
+  [iterperm/rec_anytime/s0 1137s] trained=0.982 unseen=0.004 | unseen oracle=0.003
+  [iterperm/rec_anytime/s1 1156s] trained=0.396 unseen=0.076 | unseen oracle=0.089
+  [iterperm/rec_anytime/s2 1187s] trained=0.647 unseen=0.048 | unseen oracle=0.069
+  [iterperm/cot/s0 456s] trained=1.0 unseen=0.062
+  [iterperm/cot/s1 447s] trained=1.0 unseen=0.0
+  [iterperm/cot/s2 449s] trained=1.0 unseen=0.0
+  [s5/vanilla/s0 467s] trained=0.663 unseen=0.32
+  [s5/vanilla/s1 463s] trained=0.506 unseen=0.328
+  [s5/vanilla/s2 457s] trained=0.598 unseen=0.325
+  [s5/rec_learned/s0 1621s] trained=0.615 unseen=0.392 | unseen oracle=0.421
+  [s5/rec_learned/s1 1681s] trained=0.531 unseen=0.367 | unseen oracle=0.372
+  [s5/rec_learned/s2 1727s] trained=0.585 unseen=0.365 | unseen oracle=0.41
+  [s5/rec_functional/s0 2255s] trained=0.823 unseen=0.373 | unseen oracle=0.374
+  [s5/rec_functional/s1 2769s] trained=0.642 unseen=0.346 | unseen oracle=0.339
+  [s5/rec_functional/s2 2731s] trained=0.671 unseen=0.362 | unseen oracle=0.431
+  [s5/rec_struct/s0 2137s] trained=0.387 unseen=0.29 | unseen oracle=0.36
+  [s5/rec_struct/s1 2187s] trained=0.408 unseen=0.284 | unseen oracle=0.44
+  [s5/rec_struct/s2 2074s] trained=0.381 unseen=0.29 | unseen oracle=0.432
+  [s5/rec_anytime/s0 2624s] trained=0.562 unseen=0.376 | unseen oracle=0.377
+  [s5/rec_anytime/s1 2469s] trained=0.518 unseen=0.35 | unseen oracle=0.341
+definitive matrix | seeds=[0, 1, 2] tasks=['iterperm', 's5', 'parity'] device=mps
+  [iterperm/vanilla/s0 cache] trained=0.257 unseen=0.084
+  [iterperm/vanilla/s1 cache] trained=0.216 unseen=0.081
+  [iterperm/vanilla/s2 cache] trained=0.224 unseen=0.106
+  [iterperm/rec_learned/s0 cache] trained=0.942 unseen=0.011 | unseen oracle=0.851
+  [iterperm/rec_learned/s1 cache] trained=1.0 unseen=0.0 | unseen oracle=1.0
+  [iterperm/rec_learned/s2 cache] trained=1.0 unseen=0.0 | unseen oracle=1.0
+  [iterperm/rec_functional/s0 cache] trained=1.0 unseen=0.0 | unseen oracle=1.0
+  [iterperm/rec_functional/s1 cache] trained=0.915 unseen=0.042 | unseen oracle=0.624
+  [iterperm/rec_functional/s2 cache] trained=1.0 unseen=0.0 | unseen oracle=0.995
+  [iterperm/rec_struct/s0 cache] trained=0.125 unseen=0.011 | unseen oracle=0.862
+  [iterperm/rec_struct/s1 cache] trained=0.125 unseen=0.0 | unseen oracle=1.0
+  [iterperm/rec_struct/s2 cache] trained=0.125 unseen=0.0 | unseen oracle=0.997
+  [iterperm/rec_anytime/s0 cache] trained=0.982 unseen=0.004 | unseen oracle=0.003
+  [iterperm/rec_anytime/s1 cache] trained=0.396 unseen=0.076 | unseen oracle=0.089
+  [iterperm/rec_anytime/s2 cache] trained=0.647 unseen=0.048 | unseen oracle=0.069
+  [iterperm/cot/s0 cache] trained=1.0 unseen=0.062
+  [iterperm/cot/s1 cache] trained=1.0 unseen=0.0
+  [iterperm/cot/s2 cache] trained=1.0 unseen=0.0
+  [s5/vanilla/s0 cache] trained=0.663 unseen=0.32
+  [s5/vanilla/s1 cache] trained=0.506 unseen=0.328
+  [s5/vanilla/s2 cache] trained=0.598 unseen=0.325
+  [s5/rec_learned/s0 cache] trained=0.615 unseen=0.392 | unseen oracle=0.421
+  [s5/rec_learned/s1 cache] trained=0.531 unseen=0.367 | unseen oracle=0.372
+  [s5/rec_learned/s2 cache] trained=0.585 unseen=0.365 | unseen oracle=0.41
+  [s5/rec_functional/s0 cache] trained=0.823 unseen=0.373 | unseen oracle=0.374
+  [s5/rec_functional/s1 cache] trained=0.642 unseen=0.346 | unseen oracle=0.339
+  [s5/rec_functional/s2 cache] trained=0.671 unseen=0.362 | unseen oracle=0.431
+  [s5/rec_struct/s0 cache] trained=0.387 unseen=0.29 | unseen oracle=0.36
+  [s5/rec_struct/s1 cache] trained=0.408 unseen=0.284 | unseen oracle=0.44
+  [s5/rec_struct/s2 cache] trained=0.381 unseen=0.29 | unseen oracle=0.432
+  [s5/rec_anytime/s0 cache] trained=0.562 unseen=0.376 | unseen oracle=0.377
+  [s5/rec_anytime/s1 cache] trained=0.518 unseen=0.35 | unseen oracle=0.341
+  [s5/rec_anytime/s2 1636s] trained=0.7 unseen=0.383 | unseen oracle=0.389
+  [parity/vanilla/s0 375s] trained=0.607 unseen=0.499
+  [parity/vanilla/s1 374s] trained=0.734 unseen=0.496
+  [parity/vanilla/s2 372s] trained=0.59 unseen=0.502
+  [parity/rec_learned/s0 1376s] trained=0.908 unseen=0.5 | unseen oracle=0.554
+  [parity/rec_learned/s1 1483s] trained=0.727 unseen=0.465 | unseen oracle=0.551
+  [parity/rec_learned/s2 1600s] trained=0.913 unseen=0.496 | unseen oracle=0.526
+  [parity/rec_functional/s0 1845s] trained=0.955 unseen=0.499 | unseen oracle=0.532
+  [parity/rec_functional/s1 1910s] trained=0.93 unseen=0.499 | unseen oracle=0.587
+  [parity/rec_functional/s2 1878s] trained=1.0 unseen=0.518 | unseen oracle=0.533
+  [parity/rec_struct/s0 1655s] trained=0.612 unseen=0.497 | unseen oracle=0.535
+  [parity/rec_struct/s1 1698s] trained=0.602 unseen=0.502 | unseen oracle=0.554
+  [parity/rec_struct/s2 1749s] trained=0.593 unseen=0.503 | unseen oracle=0.559
+  [parity/rec_anytime/s0 1764s] trained=0.782 unseen=0.505 | unseen oracle=0.524
+  [parity/rec_anytime/s1 1824s] trained=0.75 unseen=0.512 | unseen oracle=0.509
+  [parity/rec_anytime/s2 1887s] trained=0.865 unseen=0.501 | unseen oracle=0.504
+
+DONE in 393 min. Results in results/definitive/

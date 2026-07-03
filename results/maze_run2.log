@@ -1,0 +1,45 @@
+maze flagship | train N=11 (T=40) -> test N=[11, 17, 23, 29] (T=60) | params=45411
+  step 0 loss 2.257 (3s)
+  step 1000 loss 0.052 (750s)
+  step 2000 loss 0.029 (1480s)
+  step 3000 loss 0.014 (2162s)
+  N=11 [train] pathIoU: convergence=1.00 fixed6=0.99 learned=1.00 | conv_step=3.8 (true_path~27.7)
+  N=17 [BIGGER] pathIoU: convergence=0.93 fixed6=0.86 learned=0.95 | conv_step=9.1 (true_path~65.1)
+  N=23 [BIGGER] pathIoU: convergence=0.77 fixed6=0.68 learned=0.79 | conv_step=14.6 (true_path~106.0)
+  N=29 [BIGGER] pathIoU: convergence=0.69 fixed6=0.63 learned=0.69 | conv_step=20.3 (true_path~169.0)
+[W NNPACK.cpp:64] Could not initialize NNPACK! Reason: Unsupported hardware.
+
+=== solved N=29 maze at convergence (* = predicted path) ===
+#############################
+#S**#   #    ***#  *******# #
+###*# # # ###*#*###*#####*# #
+# #*# #     #*#***#***#***# #
+# #*##### ###*###*###*#*### #
+# #*#***# #***#***#***#***# #
+# #*#*#*# #*###*###*#####*# #
+# #***#*# #*# #*#  ***#***# #
+# #####*###*# #*#####*#*### #
+# #***#*#***# #*****#*#*#   #
+# #*#*#*#*### #####*#*#*# # #
+#***#***#***#  * * ***#*# # #
+#*#######*#*###########*### #
+#***#   #*#*******#*****#***#
+###*# ###*#######*#*#####*#*#
+#***#    *#*****#*#*#  ***#*#
+#*#######*#*###*#*#*# #*###*#
+#*******#***# #*#*#*# #*#***#
+#######*##### #*#*#*###*#*###
+#     #*# #   **#*#*****#***#
+# #####*# # #####*#########*#
+#*******#       #***#*    #*#
+#*####### #########*# #####*#
+#***#       #*******#***#***#
+###*#########*#######*#*#*###
+# #*#*******#*#   #***#***# #
+# #*#*#####*#*# # #*####### #
+#  ***#    ***# #  ********G#
+#############################
+
+=== BIGGER-maze mean path-IoU: convergence=0.795  fixed6=0.721  learned=0.813 ===
+VERDICT: no clear advantage
+saved results/maze/maze.json

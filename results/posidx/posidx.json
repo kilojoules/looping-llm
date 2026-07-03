@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "S": 6,
+    "k_target": 5,
+    "seeds": [
+      0
+    ],
+    "steps": 3000
+  },
+  "iperm(reuse)": {
+    "deep_all": {
+      "oracle": 1.0,
+      "probe": 1.0
+    },
+    "deep_every2": {
+      "oracle": 1.0,
+      "probe": 1.0
+    },
+    "deep_first": {
+      "oracle": 1.0,
+      "probe": 1.0
+    },
+    "deep_last": {
+      "oracle": 1.0,
+      "probe": 1.0
+    }
+  },
+  "posidx(indexed)": {
+    "deep_all": {
+      "oracle": 0.171,
+      "probe": 0.177
+    },
+    "deep_every2": {
+      "oracle": 0.165,
+      "probe": 0.175
+    },
+    "deep_first": {
+      "oracle": 0.162,
+      "probe": 0.18
+    },
+    "deep_last": {
+      "oracle": 0.162,
+      "probe": 0.175
+    }
+  }
+}

@@ -1,0 +1,13 @@
+  fixed    seed0: in-dist oracle=1.000 unseen=0.793 | halt@k=6/10/12 = 6.0/4.02/4.03  halt-slope(unseen)=-0.165
+  fixed    seed1: in-dist oracle=1.000 unseen=0.814 | halt@k=6/10/12 = 6.0/5.9/5.8  halt-slope(unseen)=-0.009
+  >> fixed    crystallized=2/2  halt@6/10/12=6.0/5.0/4.9 slope=-0.09
+
+  variable seed0: in-dist oracle=1.000 unseen=0.634 | halt@k=6/10/12 = 6.0/4.0/4.0  halt-slope(unseen)=0.0
+  variable seed1: in-dist oracle=1.000 unseen=0.871 | halt@k=6/10/12 = 6.0/4.0/4.0  halt-slope(unseen)=0.069
+  >> variable crystallized=2/2  halt@6/10/12=6.0/4.0/4.0 slope=0.04
+
+=== control wall vs variable-depth (crystallized seeds; halt chosen-step should TRACK k if fixed) ===
+  fixed:    halt@6/10/12 = 6.0/4.96/4.915  slope(unseen)=-0.087
+  variable: halt@6/10/12 = 6.0/4.0/4.0  slope(unseen)=0.035
+  VERDICT: control wall ROBUST to variable-depth (halt still plateaus OOD)
+saved results/var_depth/var_depth.json

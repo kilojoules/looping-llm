@@ -1,0 +1,7 @@
+S=8 steps=500 cw=2 k=1-only
+  Tmax1 deep0 (vanilla-equiv)      L=0.143 O=0.674 best=1 perstep=[0.674, 0.143]  (39s)
+  Tmax1 deep1                      L=0.232 O=0.629 best=1 perstep=[0.629, 0.232]  (37s)
+  Tmax3 deep1 haltsup0             L=0.121 O=0.73 best=1 perstep=[0.73, 0.088, 0.119]  (63s)
+  Tmax3 deep1 haltsup0.5           L=0.49 O=0.49 best=1 perstep=[0.49, 0.158, 0.146]  (63s)
+  Tmax3 deep1 add init0            L=1.0 O=1.0 best=1 perstep=[1.0, 1.0, 1.0]  (64s)
+done

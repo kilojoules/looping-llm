@@ -1,0 +1,3 @@
+S=8 steps=800 k_target=1  (L=learned-halt acc, O=oracle@k acc, b=best step)
+  cw4 concat random deep+haltsup     k1:L0.127/O0.127/b1
+        perstep k=1: [0.127, 0.127, 0.127, 0.127, 0.127, 0.127]

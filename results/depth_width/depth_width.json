@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "S": 8,
+    "k_target": 6,
+    "seed": 0,
+    "chance": 0.125
+  },
+  "tied+inject(add)": {
+    "params": 482561,
+    "indist_oracle": 1.0,
+    "unseen_oracle": 0.878
+  },
+  "tied,no-inject": {
+    "params": 482561,
+    "indist_oracle": 0.127,
+    "unseen_oracle": 0.115
+  },
+  "vanilla(untied)": {
+    "params": 1218048,
+    "indist_oracle": 0.55,
+    "unseen_oracle": 0.016
+  }
+}

@@ -1,0 +1,14 @@
+
+== standard(time-embed) ==
+  acc_vs_step (t=1..28): [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.906, 0.829, 0.679, 0.481, 0.297, 0.2, 0.146, 0.101, 0.081, 0.105, 0.111, 0.125, 0.131, 0.155, 0.15, 0.118, 0.105, 0.115, 0.114, 0.112]
+  oracle@(k+mS): {'k+0S(t=4)': 1.0, 'k+1S(t=12)': 0.481, 'k+2S(t=20)': 0.125}
+  measured period=1 (true S=8, corr=0.61); mean acc past k=0.38
+  DYNAMICS: learned cycle period=1 (S=8)
+
+== step-agnostic ==
+  acc_vs_step (t=1..28): [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.997, 0.968, 0.893, 0.693, 0.458, 0.26, 0.149, 0.137, 0.106, 0.113, 0.126, 0.111, 0.138, 0.146, 0.118, 0.135, 0.108, 0.121, 0.133, 0.107, 0.156]
+  oracle@(k+mS): {'k+0S(t=4)': 1.0, 'k+1S(t=12)': 0.458, 'k+2S(t=20)': 0.138}
+  measured period=1 (true S=8, corr=0.64); mean acc past k=0.38
+  DYNAMICS: learned cycle period=1 (S=8)
+
+saved results/overthink/overthink.json

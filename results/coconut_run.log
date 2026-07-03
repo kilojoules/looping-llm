@@ -1,0 +1,23 @@
+
+== stride=1,loops=0  params=425K trunk_depth=2 ==
+   acc={5: 1.0, 10: 1.0}  tokens={5: 5.0, 10: 10.0}  compute={5: 10.0, 10: 20.0}
+
+== stride=5,loops=0  params=425K trunk_depth=2 ==
+   acc={5: 0.695, 10: 0.715}  tokens={5: 1.0, 10: 2.0}  compute={5: 2.0, 10: 4.0}
+
+== stride=5,loops=3  params=623K trunk_depth=5 ==
+   acc={5: 0.992, 10: 0.99}  tokens={5: 1.0, 10: 2.0}  compute={5: 5.0, 10: 10.0}
+
+== stride=5,loops=6  params=623K trunk_depth=8 ==
+   acc={5: 0.881, 10: 0.871}  tokens={5: 1.0, 10: 2.0}  compute={5: 8.0, 10: 16.0}
+
+== stride=5,loops=9  params=623K trunk_depth=11 ==
+   acc={5: 0.996, 10: 0.992}  tokens={5: 1.0, 10: 2.0}  compute={5: 11.0, 10: 22.0}
+
+=== reading: does latent compute substitute for emitted tokens? ===
+Traceback (most recent call last):
+  File "/Users/julianquick/scratch/looping-llm/scripts/exp_coconut.py", line 97, in <module>
+    main()
+  File "/Users/julianquick/scratch/looping-llm/scripts/exp_coconut.py", line 92, in main
+    print(f"  {n:18s} k=9 acc={r['by_k'][9]['acc']}  tokens={r['by_k'][9]['tokens']}  compute={r['by_k'][9]['compute']}")
+KeyError: 9

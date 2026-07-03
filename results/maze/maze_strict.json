@@ -1,0 +1,90 @@
+{
+  "11": {
+    "convergence": {
+      "iou": 0.997,
+      "recall": 0.998,
+      "exact": 0.945
+    },
+    "fixed6": {
+      "iou": 0.992,
+      "recall": 0.993,
+      "exact": 0.938
+    },
+    "learned": {
+      "iou": 1.0,
+      "recall": 1.0,
+      "exact": 0.992
+    },
+    "oracle": {
+      "iou": 0.779,
+      "recall": 0.949,
+      "exact": 0.016
+    }
+  },
+  "17": {
+    "convergence": {
+      "iou": 0.928,
+      "recall": 0.977,
+      "exact": 0.469
+    },
+    "fixed6": {
+      "iou": 0.858,
+      "recall": 0.963,
+      "exact": 0.135
+    },
+    "learned": {
+      "iou": 0.954,
+      "recall": 0.98,
+      "exact": 0.719
+    },
+    "oracle": {
+      "iou": 0.684,
+      "recall": 0.945,
+      "exact": 0.0
+    }
+  },
+  "23": {
+    "convergence": {
+      "iou": 0.77,
+      "recall": 0.963,
+      "exact": 0.031
+    },
+    "fixed6": {
+      "iou": 0.679,
+      "recall": 0.941,
+      "exact": 0.0
+    },
+    "learned": {
+      "iou": 0.793,
+      "recall": 0.959,
+      "exact": 0.078
+    },
+    "oracle": {
+      "iou": 0.573,
+      "recall": 0.937,
+      "exact": 0.0
+    }
+  },
+  "29": {
+    "convergence": {
+      "iou": 0.687,
+      "recall": 0.931,
+      "exact": 0.0
+    },
+    "fixed6": {
+      "iou": 0.625,
+      "recall": 0.925,
+      "exact": 0.0
+    },
+    "learned": {
+      "iou": 0.693,
+      "recall": 0.923,
+      "exact": 0.0
+    },
+    "oracle": {
+      "iou": 0.328,
+      "recall": 0.929,
+      "exact": 0.0
+    }
+  }
+}

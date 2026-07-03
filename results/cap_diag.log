@@ -1,0 +1,8 @@
+S=8 steps=700 (k=1 only)
+VANILLA depth:
+  vanilla n_blocks=2       k=1 acc = 1.0
+  vanilla n_blocks=3       k=1 acc = 1.0
+  vanilla n_blocks=4       k=1 acc = 1.0
+  vanilla n_blocks=6       k=1 acc = 1.0
+RECURRENT core_width (deep+halt sup, T_max=4):
+  recurrent cw=2           k=1 acc = 0.528

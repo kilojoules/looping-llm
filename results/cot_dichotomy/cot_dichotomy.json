@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "S": 12,
+    "kt": 6
+  },
+  "rows": {
+    "1": {
+      "acc": 1.0,
+      "n_emitted": 1.0,
+      "frac_count_correct": 1.0
+    },
+    "2": {
+      "acc": 1.0,
+      "n_emitted": 2.0,
+      "frac_count_correct": 1.0
+    },
+    "3": {
+      "acc": 1.0,
+      "n_emitted": 3.0,
+      "frac_count_correct": 1.0
+    },
+    "4": {
+      "acc": 1.0,
+      "n_emitted": 4.0,
+      "frac_count_correct": 1.0
+    },
+    "5": {
+      "acc": 1.0,
+      "n_emitted": 5.0,
+      "frac_count_correct": 1.0
+    },
+    "6": {
+      "acc": 1.0,
+      "n_emitted": 6.0,
+      "frac_count_correct": 1.0
+    },
+    "7": {
+      "acc": 0.0,
+      "n_emitted": 5.07,
+      "frac_count_correct": 0.0
+    },
+    "8": {
+      "acc": 0.004,
+      "n_emitted": 5.0,
+      "frac_count_correct": 0.0
+    },
+    "9": {
+      "acc": 0.008,
+      "n_emitted": 5.0,
+      "frac_count_correct": 0.0
+    },
+    "10": {
+      "acc": 0.0,
+      "n_emitted": 5.01,
+      "frac_count_correct": 0.0
+    },
+    "11": {
+      "acc": 0.0,
+      "n_emitted": 5.13,
+      "frac_count_correct": 0.0
+    },
+    "12": {
+      "acc": 0.0,
+      "n_emitted": 5.29,
+      "frac_count_correct": 0.0
+    }
+  }
+}

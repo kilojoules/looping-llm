@@ -1,0 +1,29 @@
+
+== haltsup (baseline)  {'deep_sup_weight': 1.0, 'halt_sup_weight': 0.5, 'anytime_loss': False, 'gate_hop_signal': True} ==
+   acc(k1,k3,k6)=1.00,1.00,1.00  E[steps]/k={1: 1.01, 2: 2.0, 3: 3.01, 4: 4.02, 5: 4.97, 6: 6.01}
+   corr(k,steps)=1.00 slope=1.00 solves=True adaptive=True
+
+== anytime+deepsup  {'deep_sup_weight': 1.0, 'halt_sup_weight': 0.0, 'anytime_loss': True, 'gate_hop_signal': True} ==
+   acc(k1,k3,k6)=1.00,0.49,0.17  E[steps]/k={1: 1.0, 2: 2.0, 3: 2.0, 4: 2.0, 5: 2.0, 6: 2.0}
+   corr(k,steps)=0.65 slope=0.14 solves=False adaptive=False
+
+== deepsup_only(KLonly)  {'deep_sup_weight': 1.0, 'halt_sup_weight': 0.0, 'anytime_loss': False, 'gate_hop_signal': True} ==
+   acc(k1,k3,k6)=0.00,1.00,0.00  E[steps]/k={1: 3.5, 2: 3.5, 3: 3.5, 4: 3.5, 5: 3.5, 6: 3.5}
+   corr(k,steps)=0.00 slope=0.00 solves=False adaptive=False
+
+== haltsup_NOhop  {'deep_sup_weight': 1.0, 'halt_sup_weight': 0.5, 'anytime_loss': False, 'gate_hop_signal': False} ==
+   acc(k1,k3,k6)=0.00,0.58,0.00  E[steps]/k={1: 3.47, 2: 3.44, 3: 3.48, 4: 3.48, 5: 3.45, 6: 3.53}
+   corr(k,steps)=0.56 slope=0.01 solves=False adaptive=False
+
+== anytime_NOhop  {'deep_sup_weight': 1.0, 'halt_sup_weight': 0.0, 'anytime_loss': True, 'gate_hop_signal': False} ==
+   acc(k1,k3,k6)=1.00,1.00,1.00  E[steps]/k={1: 1.07, 2: 2.0, 3: 3.0, 4: 4.0, 5: 5.0, 6: 6.0}
+   corr(k,steps)=1.00 slope=0.99 solves=True adaptive=True
+
+saved results/haltsignal/haltsignal.json
+
+=== reading ===
+  haltsup (baseline)       solves=True  adaptive=True  corr=1.0
+  anytime+deepsup          solves=False adaptive=False corr=0.655
+  deepsup_only(KLonly)     solves=False adaptive=False corr=0.0
+  haltsup_NOhop            solves=False adaptive=False corr=0.561
+  anytime_NOhop            solves=True  adaptive=True  corr=1.0

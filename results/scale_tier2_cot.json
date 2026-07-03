@@ -1,0 +1,116 @@
+{
+  "count": {
+    "2": {
+      "acc": 0.76,
+      "stop_exact": 1.0,
+      "mean_steps": 2.0
+    },
+    "4": {
+      "acc": 0.68,
+      "stop_exact": 1.0,
+      "mean_steps": 4.0
+    },
+    "6": {
+      "acc": 0.8,
+      "stop_exact": 1.0,
+      "mean_steps": 6.0
+    },
+    "8": {
+      "acc": 0.28,
+      "stop_exact": 1.0,
+      "mean_steps": 8.0
+    },
+    "10": {
+      "acc": 0.52,
+      "stop_exact": 1.0,
+      "mean_steps": 10.0
+    },
+    "12": {
+      "acc": 0.48,
+      "stop_exact": 1.0,
+      "mean_steps": 12.0
+    },
+    "14": {
+      "acc": 0.4,
+      "stop_exact": 1.0,
+      "mean_steps": 14.0
+    },
+    "16": {
+      "acc": 0.48,
+      "stop_exact": 1.0,
+      "mean_steps": 16.0
+    },
+    "18": {
+      "acc": 0.36,
+      "stop_exact": 1.0,
+      "mean_steps": 18.0
+    },
+    "20": {
+      "acc": 0.32,
+      "stop_exact": 1.0,
+      "mean_steps": 20.0
+    },
+    "24": {
+      "acc": 0.36,
+      "stop_exact": 1.0,
+      "mean_steps": 24.0
+    }
+  },
+  "content": {
+    "2": {
+      "acc": 0.76,
+      "stop_exact": 0.84,
+      "mean_steps": 3.72
+    },
+    "4": {
+      "acc": 0.68,
+      "stop_exact": 0.68,
+      "mean_steps": 5.52
+    },
+    "6": {
+      "acc": 0.64,
+      "stop_exact": 0.6,
+      "mean_steps": 7.52
+    },
+    "8": {
+      "acc": 0.76,
+      "stop_exact": 0.68,
+      "mean_steps": 8.64
+    },
+    "10": {
+      "acc": 0.72,
+      "stop_exact": 0.68,
+      "mean_steps": 9.64
+    },
+    "12": {
+      "acc": 0.76,
+      "stop_exact": 0.6,
+      "mean_steps": 11.0
+    },
+    "14": {
+      "acc": 0.68,
+      "stop_exact": 0.48,
+      "mean_steps": 12.92
+    },
+    "16": {
+      "acc": 0.6,
+      "stop_exact": 0.32,
+      "mean_steps": 12.24
+    },
+    "18": {
+      "acc": 0.6,
+      "stop_exact": 0.4,
+      "mean_steps": 13.48
+    },
+    "20": {
+      "acc": 0.64,
+      "stop_exact": 0.44,
+      "mean_steps": 13.6
+    },
+    "24": {
+      "acc": 0.68,
+      "stop_exact": 0.16,
+      "mean_steps": 14.12
+    }
+  }
+}

@@ -1,0 +1,31 @@
+
+== until_sink seed0 (train L<=5) ==
+  L= 1 [train] learned=1.00 convergence=0.84 oracle=0.24 (conv_step=3.7)
+  L= 2 [train] learned=0.99 convergence=0.85 oracle=0.28 (conv_step=4.3)
+  L= 3 [train] learned=0.99 convergence=0.86 oracle=0.26 (conv_step=5.0)
+  L= 4 [train] learned=0.97 convergence=0.90 oracle=0.24 (conv_step=5.2)
+  L= 5 [train] learned=0.91 convergence=0.92 oracle=0.24 (conv_step=6.0)
+  L= 6 [UNSEEN] learned=0.60 convergence=0.91 oracle=0.31 (conv_step=6.3)
+  L= 7 [UNSEEN] learned=0.74 convergence=0.87 oracle=0.30 (conv_step=6.2)
+  L= 8 [UNSEEN] learned=0.80 convergence=0.90 oracle=0.29 (conv_step=6.1)
+  L= 9 [UNSEEN] learned=0.82 convergence=0.89 oracle=0.33 (conv_step=6.1)
+  L=10 [UNSEEN] learned=0.78 convergence=0.90 oracle=0.30 (conv_step=6.0)
+  L=11 [UNSEEN] learned=0.83 convergence=0.87 oracle=0.29 (conv_step=6.1)
+
+== until_sink seed1 (train L<=5) ==
+  L= 1 [train] learned=1.00 convergence=0.97 oracle=0.43 (conv_step=2.5)
+  L= 2 [train] learned=1.00 convergence=0.97 oracle=0.40 (conv_step=3.4)
+  L= 3 [train] learned=1.00 convergence=0.94 oracle=0.37 (conv_step=4.5)
+  L= 4 [train] learned=1.00 convergence=0.99 oracle=0.39 (conv_step=5.1)
+  L= 5 [train] learned=0.99 convergence=0.94 oracle=0.41 (conv_step=6.1)
+  L= 6 [UNSEEN] learned=0.47 convergence=0.84 oracle=0.45 (conv_step=6.7)
+  L= 7 [UNSEEN] learned=0.64 convergence=0.82 oracle=0.37 (conv_step=6.6)
+  L= 8 [UNSEEN] learned=0.66 convergence=0.85 oracle=0.42 (conv_step=6.5)
+  L= 9 [UNSEEN] learned=0.65 convergence=0.84 oracle=0.41 (conv_step=6.5)
+  L=10 [UNSEEN] learned=0.68 convergence=0.86 oracle=0.44 (conv_step=6.5)
+  L=11 [UNSEEN] learned=0.71 convergence=0.85 oracle=0.42 (conv_step=6.5)
+
+=== UNSEEN-L (L>5) mean accuracy ===
+  learned-gate=0.7  convergence-halt=0.869  oracle=0.361
+  VERDICT: no clear advantage
+saved results/sink/sink.json

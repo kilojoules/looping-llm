@@ -1,0 +1,24 @@
+  deep_every2    seed0: in-dist oracle=0.891 learned=0.891  unseen=0.093 probe_s_t=0.838
+  deep_every2    seed1: in-dist oracle=1.000 learned=1.000  unseen=0.863 probe_s_t=1.0
+  >> deep_every2    MEAN in-dist oracle=0.946 learned=0.946 unseen=0.478 probe=0.919
+
+  deep_every3    seed0: in-dist oracle=1.000 learned=1.000  unseen=0.789 probe_s_t=1.0
+  deep_every3    seed1: in-dist oracle=0.976 learned=0.901  unseen=0.201 probe_s_t=0.969
+  >> deep_every3    MEAN in-dist oracle=0.988 learned=0.951 unseen=0.495 probe=0.984
+
+  deep_first     seed0: in-dist oracle=1.000 learned=1.000  unseen=0.881 probe_s_t=1.0
+  deep_first     seed1: in-dist oracle=1.000 learned=1.000  unseen=0.903 probe_s_t=1.0
+  >> deep_first     MEAN in-dist oracle=1.000 learned=1.000 unseen=0.892 probe=1.0
+
+=== DOSE-RESPONSE (S=8, k<=6); answer-only floor (max rec_ao/vanilla)=0.748 ===
+   deep_all       in-dist oracle=1.000  (+0.252 vs floor)  ABOVE floor (scaffolding helps)  probe=1.0
+   deep_every2    in-dist oracle=0.946  (+0.198 vs floor)  ABOVE floor (scaffolding helps)  probe=0.919
+   deep_every3    in-dist oracle=0.988  (+0.240 vs floor)  ABOVE floor (scaffolding helps)  probe=0.984
+   deep_first     in-dist oracle=1.000  (+0.252 vs floor)  ABOVE floor (scaffolding helps)  probe=1.0
+   deep_last      in-dist oracle=0.756  (+0.008 vs floor)  ~at floor  probe=0.601
+   deep_noise.10  in-dist oracle=1.000  (+0.252 vs floor)  ABOVE floor (scaffolding helps)  probe=1.0
+   deep_noise.25  in-dist oracle=1.000  (+0.252 vs floor)  ABOVE floor (scaffolding helps)  probe=1.0
+   deep_noise.50  in-dist oracle=0.497  (-0.251 vs floor)  BELOW floor (sparse targets HURT)  probe=0.483
+  Read: per-step targets above the floor => the signal (not the loop) carries the win; below the floor => sparse/contradictory targets are worse than none.
+
+saved results/d2_dose/d2_dose.json
