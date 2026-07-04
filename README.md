@@ -1,19 +1,57 @@
-# looping-llm
+# looping-llm — knowing when a loop is done
 
-A small, probe-instrumented testbed for comparing **looping / recurrence philosophies** in language
-models — and for asking *when a learned iterative computer can know it is done*. Everything is tiny
-(n_embed 128–256, weight-tied cores, ~0.5–1.2M params), runs on Apple MPS or a briefly-rented GPU
-(local runs are free on MPS; total paid compute to date ≈ $10 of GPU rental; ledger in `COSTS.md`). The point is
-**mechanism, not magnitude**: controlled demonstrations with ground-truth intermediates, graded
-honestly, never frontier-scale claims.
+**A controlled study of when a neural network that computes by looping can tell that it has finished —
+and why that turns out to be a monitoring problem.**
 
-## Headline result — the halting law
+## TL;DR (no background needed)
+
+Modern AI increasingly *thinks longer*: models loop the same step many times, write chain-of-thought, or
+run agent loops that revise "until done." I built a tiny, fully-instrumented testbed of such looping
+models — small enough (≈1M parameters) to read out exactly what they compute at every step — to ask one
+question: **can a looping model learn to know when it's finished?**
+
+The surprising finding: a model can learn to *run its computation deeper than it was ever trained on* —
+but it consistently **cannot** learn *when to stop*, and whether it can stop *at all* hinges on one
+structural property. If "done" is a **state the computation settles into** (a fixed point it reaches and
+stays at), the model can sometimes detect it. If "done" is a **count** ("do exactly k steps"), it
+robustly cannot — and no clever way of *telling* it the number k fixes this; the fix has to be built into
+what the model is trained to *do*. (A full external code review then found a real flaw in my strongest
+positive result and I downgraded it — the correction is in the repo, ⚠️ below. That's a feature, not a
+bug: it shows how the work holds up.)
+
+![Past the trained depth, the operator still computes but the learned halt collapses](results/generalize/acc_vs_k.png)
+
+*Read in three seconds: past the depth it was trained to (dashed line), the model can still **compute** the
+answer (red — read at the true step) but can no longer **decide when to stop** (green — its learned halt
+falls off a cliff right at the training boundary). It knew how; it stopped wrong. This is the clean,
+leakage-free version of the core result.*
+
+## Why this is a safety project
+
+As models spend more test-time compute — recurrent depth, chain-of-thought, agents that loop until done —
+three monitoring questions sharpen, and this work gives a measured handle on each:
+
+- **Convergence vs. drift.** Can you trust that a loop has actually *finished*, or has it quietly walked
+  past the answer? I show "just read at max depth" is **unsafe** — over-iterating corrupts an already-correct
+  answer — and that a model's ability to detect its own completion depends on structure it usually lacks.
+- **Chain-of-thought faithfulness.** In the one setting where the answer is peekable, the model writes a
+  confident reasoning trace that **doesn't reflect its actual computation** — a measured instance of
+  unfaithful CoT, exactly where a monitor would be most tempted to trust the trace.
+- **Probe-based monitoring.** Reading a model's intermediate "thoughts" with a linear probe is faithful in
+  a clean regime but **degrades as the computation superposes** — a concrete bound on when latent-reasoning
+  monitors can be relied on.
+
+Everything is deliberately tiny (mechanism, not magnitude; ground-truth intermediates; graded honestly,
+never frontier-scale claims). Local runs are free on Apple MPS; total paid compute ≈ $10 of rented GPU.
+
+## The result, precisely — the halting law
 
 The **robust, clean half** (not leakage-affected):
 
-> **Count-defined stopping ("stop after exactly k steps") provably fails to extrapolate to unseen depth,
-> and cannot be rescued by extrapolation-safe input encodings, gate features, or latent-geometry
-> criteria — the failure is in the trained dynamics, not the representation.**
+> **Count-defined stopping ("stop after exactly k steps") *robustly* fails to extrapolate to unseen depth
+> — consistently across tasks, seeds, and every fix tried (extrapolation-safe input encodings, gate
+> features, latent-geometry criteria) — and the failure is in the trained dynamics, not the
+> representation.** (A strong empirical result across the suite, not a formal theorem.)
 
 The **positive half — genuine but downgraded** (external review, 2026-07-04):
 
