@@ -360,6 +360,107 @@ class UntilSink:
         return Batch(inp, tgt, Ls, traj, answer, rpos, view)
 
 
+class UntilSinkPayload:
+    """Leakage-resistant absorbing computation.
+
+    A control state ``a`` follows a random chain to its unique self-loop.  A payload ``p`` is updated
+    on every edge by a random non-zero modular increment attached to the current control state::
+
+        a_next = f(a)
+        p_next = p + delta[a] (mod P)
+
+    At the sink, ``f(a)=a`` and ``delta[a]=0``, so all P joint states ``(sink, p)`` are absorbing.
+    The input is an explicit lookup table over the S*P joint states.  A static scan therefore reveals
+    P terminal candidates, not which one the sampled start reaches.  Identifying the correct payload
+    still requires following the path, while each recurrent step remains a simple content lookup.
+    """
+
+    name = "until_sink_payload"
+
+    def __init__(self, n_symbols: int = 12, n_payloads: int = 8, k_vocab: int = 32):
+        self.S = int(n_symbols)
+        self.P = int(n_payloads)
+        self.k_vocab = int(k_vocab)
+        self.PAIR0 = 0
+        self.SEP = self.S * self.P
+        self.ANS = self.SEP + 1
+        self.PAD = self.SEP + 2
+        self.BOS = self.SEP + 3
+        self.vocab_size = self.SEP + 4
+        self.table_len = 2 * self.S * self.P
+
+    def pair_token(self, control, payload):
+        return self.PAIR0 + control * self.P + payload
+
+    def decode_pair(self, token):
+        z = token - self.PAIR0
+        return torch.div(z, self.P, rounding_mode="floor"), z.remainder(self.P)
+
+    def sample(self, batch_size, k_min=1, k_max=8, ks=None, view="latent", device="cpu",
+               seed=None, stride=1):
+        if view != "latent":
+            raise NotImplementedError("until_sink_payload supports the 'latent' view only")
+        g = torch.Generator().manual_seed(int(seed)) if seed is not None else None
+        B, S, P = batch_size, self.S, self.P
+        Ls = (ks.clone() if ks is not None else
+              torch.randint(k_min, k_max + 1, (B,), generator=g)).clamp(1, S - 1)
+        fmap = torch.empty(B, S, dtype=torch.long)
+        delta = torch.empty(B, S, dtype=torch.long)
+        starts = torch.empty(B, dtype=torch.long)
+        payload0 = torch.randint(0, P, (B,), generator=g)
+        sinks = torch.empty(B, dtype=torch.long)
+        traj = torch.full((B, self.k_vocab + 1), -1, dtype=torch.long)
+
+        for i in range(B):
+            order = torch.randperm(S, generator=g)
+            f = torch.empty(S, dtype=torch.long)
+            f[order[:-1]] = order[1:]
+            f[order[-1]] = order[-1]
+            # Every pre-terminal edge changes the payload.  Therefore the joint decoded state cannot
+            # repeat before arrival; at the terminal it repeats forever.
+            d = torch.randint(1, P, (S,), generator=g)
+            d[order[-1]] = 0
+            fmap[i], delta[i], sinks[i] = f, d, order[-1]
+            Li = int(Ls[i])
+            a = order[S - 1 - Li]
+            p = payload0[i]
+            starts[i] = a
+            traj[i, 0] = self.pair_token(a, p)
+            for t in range(1, self.k_vocab + 1):
+                p = (p + d[a]) % P
+                a = f[a]
+                traj[i, t] = self.pair_token(a, p)
+
+        ar = torch.arange(B)
+        answer = traj[ar, Ls]
+        # Explicit joint-state transition table followed by the joint start state.  The P entries
+        # (sink, p)->(sink, p) are all fixed points, so table scanning alone leaves P equiprobable
+        # terminal payloads.
+        joint = torch.arange(S * P)
+        joint_a = torch.div(joint, P, rounding_mode="floor")
+        joint_p = joint.remainder(P)
+        jmap = torch.empty(B, S * P, dtype=torch.long)
+        for i in range(B):
+            na = fmap[i, joint_a]
+            npay = (joint_p + delta[i, joint_a]) % P
+            jmap[i] = self.pair_token(na, npay)
+
+        # [BOS, (joint, F(joint))*(S*P), SEP, start-joint, ANS]
+        T = self.table_len + 4
+        inp = torch.full((B, T), self.PAD, dtype=torch.long)
+        tgt = torch.full((B, T), IGNORE, dtype=torch.long)
+        inp[:, 0] = self.BOS
+        inp[:, 1:1 + self.table_len:2] = joint.unsqueeze(0).expand(B, -1)
+        inp[:, 2:1 + self.table_len:2] = jmap
+        sep = 1 + self.table_len
+        inp[:, sep] = self.SEP
+        inp[:, sep + 1] = traj[:, 0]
+        inp[:, sep + 2] = self.ANS
+        rpos = torch.full((B,), sep + 2, dtype=torch.long)
+        tgt[ar, rpos] = answer
+        return Batch(inp, tgt, Ls, traj, answer, rpos, view)
+
+
 class KeyValueRecall:
     """In-context key->value recall (the STORAGE axis): N pairs then a query -> its value. ~zero
     manipulation depth (a 1-step associative lookup), so loop iteration should NOT help — the foil
@@ -751,6 +852,7 @@ TASKS = {
     "parity": Parity,
     "perm_composition": PermutationComposition,
     "until_sink": UntilSink,
+    "until_sink_payload": UntilSinkPayload,
     "kv_recall": KeyValueRecall,
     "posidx_perm": PositionIndexedPermutation,
     "dual_perm": DualPermutation,

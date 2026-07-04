@@ -1,0 +1,118 @@
+{
+  "criteria": {
+    "oracle_pair_min": 0.9,
+    "trajectory_fidelity_min": 0.9,
+    "one_step_payload_max": 0.433,
+    "halt_pair_min": 0.8,
+    "halt_mae_max": 1.0
+  },
+  "arms": {
+    "content_t3": {
+      "0": {
+        "ood_natural_pair": 0.2441,
+        "ood_natural_payload": 0.3418,
+        "ood_early_payload": 0.3047,
+        "ood_oracle_pair": 0.4746,
+        "ood_trajectory_fidelity": 0.6954,
+        "ood_halt_mae": 1.2383,
+        "ood_terminal_stability_m4": 0.5273,
+        "ood_repeat_pair": 0.498,
+        "ood_repeat_mae": 0.8887
+      },
+      "1": {
+        "ood_natural_pair": 0.2832,
+        "ood_natural_payload": 0.3262,
+        "ood_early_payload": 0.3047,
+        "ood_oracle_pair": 0.3301,
+        "ood_trajectory_fidelity": 0.5962,
+        "ood_halt_mae": 1.2598,
+        "ood_terminal_stability_m4": 0.3535,
+        "ood_repeat_pair": 0.3398,
+        "ood_repeat_mae": 1.0605
+      },
+      "2": {
+        "ood_natural_pair": 0.2793,
+        "ood_natural_payload": 0.3301,
+        "ood_early_payload": 0.3047,
+        "ood_oracle_pair": 0.3359,
+        "ood_trajectory_fidelity": 0.5283,
+        "ood_halt_mae": 1.3164,
+        "ood_terminal_stability_m4": 0.332,
+        "ood_repeat_pair": 0.3281,
+        "ood_repeat_mae": 1.1074
+      },
+      "3": {
+        "ood_natural_pair": 0.2441,
+        "ood_natural_payload": 0.2773,
+        "ood_early_payload": 0.3047,
+        "ood_oracle_pair": 0.2734,
+        "ood_trajectory_fidelity": 0.5504,
+        "ood_halt_mae": 1.3555,
+        "ood_terminal_stability_m4": 0.2676,
+        "ood_repeat_pair": 0.2754,
+        "ood_repeat_mae": 1.2227
+      },
+      "4": {
+        "ood_natural_pair": 0.2773,
+        "ood_natural_payload": 0.2871,
+        "ood_early_payload": 0.3047,
+        "ood_oracle_pair": 0.293,
+        "ood_trajectory_fidelity": 0.4948,
+        "ood_halt_mae": 1.4297,
+        "ood_terminal_stability_m4": 0.3086,
+        "ood_repeat_pair": 0.293,
+        "ood_repeat_mae": 1.3672
+      },
+      "5": {
+        "ood_natural_pair": 0.2832,
+        "ood_natural_payload": 0.2852,
+        "ood_early_payload": 0.3047,
+        "ood_oracle_pair": 0.2793,
+        "ood_trajectory_fidelity": 0.4697,
+        "ood_halt_mae": 1.5,
+        "ood_terminal_stability_m4": 0.2832,
+        "ood_repeat_pair": 0.2812,
+        "ood_repeat_mae": 1.4941
+      }
+    },
+    "one_step_ao": {
+      "0": {
+        "ood_natural_pair": 0.3262,
+        "ood_natural_payload": 0.3262,
+        "ood_early_payload": 0.3262
+      },
+      "1": {
+        "ood_natural_pair": 0.4023,
+        "ood_natural_payload": 0.4043,
+        "ood_early_payload": 0.4043
+      },
+      "2": {
+        "ood_natural_pair": 0.3926,
+        "ood_natural_payload": 0.3926,
+        "ood_early_payload": 0.3926
+      }
+    }
+  },
+  "per_seed_verdicts": {
+    "0": {
+      "shortcut_clean": true,
+      "execution_clean": false,
+      "learned_content_halt": false,
+      "decoded_repeat_halt": false
+    },
+    "1": {
+      "shortcut_clean": true,
+      "execution_clean": false,
+      "learned_content_halt": false,
+      "decoded_repeat_halt": false
+    },
+    "2": {
+      "shortcut_clean": true,
+      "execution_clean": false,
+      "learned_content_halt": false,
+      "decoded_repeat_halt": false
+    }
+  },
+  "all_seed_learned_content": false,
+  "all_seed_decoded_repeat": false
+}

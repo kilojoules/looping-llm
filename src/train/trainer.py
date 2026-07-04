@@ -55,7 +55,7 @@ def evaluate(model, task, device, eval_ks, view="latent", n=512, n_steps_overrid
 def train(model, task, *, view="latent", steps=3000, bs=256, lr=1e-3, k_target=6,
           curriculum_frac=0.5, warmup=100, eval_every=300, eval_ks=(1, 2, 4, 6, 8),
           device="cpu", weight_decay=0.01, grad_clip=1.0, seed=0, log=print, eval_override=None,
-          train_n_steps_fn=None):
+          train_n_steps_fn=None, eval_n=512):
     # train_n_steps_fn(step, kcur) -> int loop count for this batch (Huginn-style variable-depth
     # training). None => the model's default T_max (fixed depth).
     set_seed(seed)
@@ -78,7 +78,7 @@ def train(model, task, *, view="latent", steps=3000, bs=256, lr=1e-3, k_target=6
         opt.step()
         sched.step()
         if step % eval_every == 0:
-            ev = evaluate(model, task, device, eval_ks, view, n_steps_override=eval_override)
+            ev = evaluate(model, task, device, eval_ks, view, n=eval_n, n_steps_override=eval_override)
             row = {"step": step, "loss": round(loss.item(), 3), "kcur": kcur,
                    "task_loss": round(float(out.get("task_loss", loss).detach().item()), 3), "eval": ev}
             hist.append(row)

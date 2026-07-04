@@ -9,23 +9,34 @@ honestly, never frontier-scale claims.
 
 ## Headline result — the halting law
 
-> **Learned self-termination generalizes to unseen depth iff the trained operator's own dynamics park
-> the *decoded* state in a *persistent* terminal.** Persistence must be taught to the state, read from
-> the decode, and cannot be bought by input encodings, gate features, or latent-geometry criteria.
+The **robust, clean half** (not leakage-affected):
 
-The evidence chain (each claim tagged by strength in `docs/WRITEUP.md`, which carries per-finding
-caveats and the frontier framing):
+> **Count-defined stopping ("stop after exactly k steps") provably fails to extrapolate to unseen depth,
+> and cannot be rescued by extrapolation-safe input encodings, gate features, or latent-geometry
+> criteria — the failure is in the trained dynamics, not the representation.**
 
-| Step | Finding | Evidence |
-|---|---|---|
-| The wall | every learned halting rule fails at unseen iteration depth while the re-applied operator extrapolates (oracle ≈1.0) | multi-task, multi-seed (`results/definitive/`, `generalize/`) |
-| The dichotomy | the same parameter-free convergence rule is ~0.85–0.94 OOD on absorbing tasks, chance on count-defined ones | `halt_dichotomy/`, `sink/` |
-| Causal proof | flipping ONLY whether the target absorbs flips halting 0.09 → 0.94 OOD (chains identical up to the answer) | `absorb_toggle/` |
-| Mechanism | count-defined leaves a knife-edge answer ([1.0, 0, 0…]); absorbing leaves a slow-decay attractor ([1.0, .96, .74…]); the wall survives a fully-crystallized operator | `halt_mechanism/` |
-| Persistence, not detectability | a marked-but-transient terminal (content-detectable, non-absorbing) defeats *every* stop rule tried | `predicate/` (negative) |
-| Quotient, not latent | no answer state is latent-contractive (ρ>1 everywhere); the attractor lives in the argmax decision region — invisible to SIR and Jacobians alike | `spectral/`, `halt_geometry/` (nulls) |
-| Dynamics, not representation | extrapolation-safe depth codes (unary, in-state thermometer) still fail — SGD learns the in-band lookup; only trajectory-taught countdown-to-absorption works (= `until_sink` in disguise) | `countdown/` (negative) |
-| Scale inversion | at 7B-with-CoT the dichotomy inverts: tape-counting is perfect to d=24, execution fidelity becomes the wall, and content-detection turns execution-bound; visible terminals invite unfaithful shortcut CoT | `scale_tier2_cot.json`, `scale_tier2b_rho.json` |
+The **positive half — genuine but downgraded** (external review, 2026-07-04):
+
+> A *persistent decoded terminal* is the mechanism by which a loop stops on content (shown genuine in
+> distribution: the model executes and convergence-halts on the accumulated answer, not a leak). But its
+> **out-of-distribution extrapolation is not cleanly established** — the strongest positive
+> (`absorb_toggle`) let the answer leak from the input table, and the leakage-resistant re-test doesn't
+> extrapolate at this scale. Treat "content-detectable halting *extrapolates*" as **suggestive, confounded**,
+> not proven. (See `docs/WRITEUP.md` frames `absorb-toggle` ⚠️ and `leakage-payload`.)
+
+The evidence chain (each claim tagged by strength in `docs/WRITEUP.md`, which carries per-finding caveats):
+
+| Step | Finding | Evidence | Status |
+|---|---|---|---|
+| The wall | every learned halting rule fails at unseen iteration depth while the re-applied operator extrapolates | `results/definitive/`, `generalize/` | clean |
+| The dichotomy | a parameter-free convergence rule is high OOD on absorbing tasks, chance on count-defined ones | `halt_dichotomy/`, `sink/` | content-side **leakage-confounded** |
+| "Causal" proof | flipping whether the target absorbs flips halting 0.09→0.94 OOD | `absorb_toggle/` | **real in-dist, leakage-assisted OOD** (downgraded) |
+| Leakage control | path-accumulated payload (table-scan → 1/P): mechanism genuine in-dist, OOD untestable (operator won't extrapolate on the multi-track task, 6 seeds) | `halting_payload/` (codex) | the honest re-test |
+| Mechanism | count-defined = knife-edge answer; absorbing = slow-decay attractor; wall survives a crystallized *count* operator | `halt_mechanism/` | count-side clean; sink-side leakage-affected |
+| Persistence, not detectability | a marked-but-transient terminal defeats *every* stop rule | `predicate/` (negative) | clean |
+| Quotient, not latent | no answer state is latent-contractive (ρ>1); attractor lives in the argmax region — invisible to SIR and Jacobians | `spectral/`, `halt_geometry/` (nulls) | clean |
+| Dynamics, not representation | extrapolation-safe depth codes still fail; only trajectory-taught countdown-to-absorption works | `countdown/` (negative) | clean |
+| Scale inversion | 7B-with-CoT: tape-counting perfect to d=24, execution fidelity becomes the wall; visible terminals invite unfaithful shortcut CoT | `scale_tier2_cot.json`, `scale_tier2b_rho.json` | clean (no self-loop leak) |
 
 The scale tiers (Huginn-3.5B capability floor; Qwen2.5-7B CoT inversion; specs for the untested tier)
 are in `docs/SCALE_PLAN.md`. The one-line synthesis across media: **the easy stopping criterion is the

@@ -31,7 +31,8 @@ class RecurrentDepth(LMBase):
                  init="random", grad_horizon=None, halt_thresh=0.5, act_eps=0.01,
                  deep_sup_weight=0.0, halt_sup_weight=0.0,
                  deep_sup_steps="all", deep_sup_noise=0.0, deep_sup_n_symbols=None,
-                 deep_sup_keep_answer_step=False, readout_bottleneck=None, readout_bottleneck_carry=False,
+                 deep_sup_keep_answer_step=False, deep_sup_tail_steps=0,
+                 readout_bottleneck=None, readout_bottleneck_carry=False,
                  anytime_loss=False, gate_hop_signal=True, gate_encoding="learned",
                  use_time_embed=True, init_countdown=False, countdown_dims=16):
         super().__init__(cfg)
@@ -63,6 +64,10 @@ class RecurrentDepth(LMBase):
         # keep the answer-step (t==k) supervised under any density, so thinning isolates the effect of
         # sparse *intermediate* scaffolding from simply dropping the endpoint the answer is read from.
         self.deep_sup_keep_answer_step = deep_sup_keep_answer_step
+        # Number of post-answer trajectory steps to supervise.  The historical default is zero.
+        # A positive value is required for experiments that distinguish a terminal merely present in
+        # the input dynamics from a terminal whose persistence is explicitly taught to the operator.
+        self.deep_sup_tail_steps = int(deep_sup_tail_steps)
         # CoT-vs-loop knob: squeeze each step's readout register through a width-b channel before the
         # answer/deep-sup readout, to find where the per-step bandwidth stops matching a discrete token.
         self.readout_bottleneck = readout_bottleneck
@@ -168,7 +173,7 @@ class RecurrentDepth(LMBase):
             if t >= Kpad:
                 break
             s_t = trajectory[:, t]
-            valid = (difficulty >= t) & (s_t >= 0) & smask[:, t - 1]
+            valid = ((difficulty + self.deep_sup_tail_steps) >= t) & (s_t >= 0) & smask[:, t - 1]
             if not valid.any():
                 continue
             if self.deep_sup_noise > 0 and ns:               # weak/noisy per-step signal (quality knob)

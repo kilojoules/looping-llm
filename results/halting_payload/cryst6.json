@@ -1,0 +1,1873 @@
+{
+  "meta": {
+    "S": 6,
+    "P": 3,
+    "k_target": 3,
+    "test_ks": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "steps": 8000,
+    "infer": 9,
+    "n_eval": 256,
+    "n_embed": 128,
+    "core_width": 2,
+    "batch_size": 128,
+    "payload_given_sink_chance": 0.3333333333333333
+  },
+  "content_t3": {
+    "0": {
+      "1": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 1.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 2.0,
+        "repeat_mae": 0.0
+      },
+      "2": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 2.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 3.0,
+        "repeat_mae": 0.0
+      },
+      "3": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.47265625
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 3.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 4.0,
+        "repeat_mae": 0.0
+      },
+      "4": {
+        "natural": {
+          "pair": 0.23046875,
+          "control": 0.5625,
+          "payload": 0.234375
+        },
+        "oracle": {
+          "pair": 0.58984375,
+          "control": 0.9609375,
+          "payload": 0.59375
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.25390625
+        },
+        "trajectory_fidelity": 0.8056640625,
+        "halt_mean": 3.25390625,
+        "halt_mae": 0.74609375,
+        "halt_exact": 0.25390625,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.58984375,
+            "control": 0.9609375,
+            "payload": 0.59375
+          },
+          {
+            "pair": 0.68359375,
+            "control": 0.98828125,
+            "payload": 0.6875
+          },
+          {
+            "pair": 0.6875,
+            "control": 0.99609375,
+            "payload": 0.6875
+          },
+          {
+            "pair": 0.69140625,
+            "control": 1.0,
+            "payload": 0.69140625
+          },
+          {
+            "pair": 0.6875,
+            "control": 1.0,
+            "payload": 0.6875
+          }
+        ],
+        "repeat": {
+          "pair": 0.65234375,
+          "control": 0.9609375,
+          "payload": 0.65625
+        },
+        "repeat_mean": 4.765625,
+        "repeat_mae": 0.390625
+      },
+      "5": {
+        "natural": {
+          "pair": 0.2578125,
+          "control": 0.60546875,
+          "payload": 0.44921875
+        },
+        "oracle": {
+          "pair": 0.359375,
+          "control": 0.984375,
+          "payload": 0.36328125
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.35546875
+        },
+        "trajectory_fidelity": 0.585156261920929,
+        "halt_mean": 3.26953125,
+        "halt_mae": 1.73046875,
+        "halt_exact": 0.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.359375,
+            "control": 0.984375,
+            "payload": 0.36328125
+          },
+          {
+            "pair": 0.37109375,
+            "control": 0.9921875,
+            "payload": 0.37109375
+          },
+          {
+            "pair": 0.37109375,
+            "control": 0.9921875,
+            "payload": 0.37109375
+          },
+          {
+            "pair": 0.3671875,
+            "control": 0.9921875,
+            "payload": 0.3671875
+          },
+          {
+            "pair": 0.3671875,
+            "control": 0.9921875,
+            "payload": 0.3671875
+          }
+        ],
+        "repeat": {
+          "pair": 0.34375,
+          "control": 0.91796875,
+          "payload": 0.375
+        },
+        "repeat_mean": 4.61328125,
+        "repeat_mae": 1.38671875
+      }
+    },
+    "1": {
+      "1": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 1.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 2.0,
+        "repeat_mae": 0.0
+      },
+      "2": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 2.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 3.0,
+        "repeat_mae": 0.0
+      },
+      "3": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.47265625
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 3.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 4.0,
+        "repeat_mae": 0.0
+      },
+      "4": {
+        "natural": {
+          "pair": 0.1796875,
+          "control": 0.81640625,
+          "payload": 0.1796875
+        },
+        "oracle": {
+          "pair": 0.2421875,
+          "control": 0.984375,
+          "payload": 0.2421875
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.25390625
+        },
+        "trajectory_fidelity": 0.6533203125,
+        "halt_mean": 3.28125,
+        "halt_mae": 0.71875,
+        "halt_exact": 0.28515625,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.2421875,
+            "control": 0.984375,
+            "payload": 0.2421875
+          },
+          {
+            "pair": 0.29296875,
+            "control": 0.99609375,
+            "payload": 0.29296875
+          },
+          {
+            "pair": 0.31640625,
+            "control": 0.99609375,
+            "payload": 0.31640625
+          },
+          {
+            "pair": 0.31640625,
+            "control": 0.99609375,
+            "payload": 0.31640625
+          },
+          {
+            "pair": 0.32421875,
+            "control": 0.99609375,
+            "payload": 0.32421875
+          }
+        ],
+        "repeat": {
+          "pair": 0.265625,
+          "control": 0.984375,
+          "payload": 0.265625
+        },
+        "repeat_mean": 4.50390625,
+        "repeat_mae": 0.60546875
+      },
+      "5": {
+        "natural": {
+          "pair": 0.38671875,
+          "control": 0.796875,
+          "payload": 0.47265625
+        },
+        "oracle": {
+          "pair": 0.41796875,
+          "control": 1.0,
+          "payload": 0.41796875
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.35546875
+        },
+        "trajectory_fidelity": 0.5390625,
+        "halt_mean": 3.20703125,
+        "halt_mae": 1.80078125,
+        "halt_exact": 0.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.41796875,
+            "control": 1.0,
+            "payload": 0.41796875
+          },
+          {
+            "pair": 0.40234375,
+            "control": 1.0,
+            "payload": 0.40234375
+          },
+          {
+            "pair": 0.39453125,
+            "control": 1.0,
+            "payload": 0.39453125
+          },
+          {
+            "pair": 0.3828125,
+            "control": 1.0,
+            "payload": 0.3828125
+          },
+          {
+            "pair": 0.3828125,
+            "control": 1.0,
+            "payload": 0.3828125
+          }
+        ],
+        "repeat": {
+          "pair": 0.4140625,
+          "control": 0.984375,
+          "payload": 0.41796875
+        },
+        "repeat_mean": 4.4921875,
+        "repeat_mae": 1.515625
+      }
+    },
+    "2": {
+      "1": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 1.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 2.0,
+        "repeat_mae": 0.0
+      },
+      "2": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 2.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 3.0,
+        "repeat_mae": 0.0
+      },
+      "3": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.47265625
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 3.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 4.0,
+        "repeat_mae": 0.0
+      },
+      "4": {
+        "natural": {
+          "pair": 0.16015625,
+          "control": 0.83203125,
+          "payload": 0.1640625
+        },
+        "oracle": {
+          "pair": 0.21484375,
+          "control": 1.0,
+          "payload": 0.21484375
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.25390625
+        },
+        "trajectory_fidelity": 0.564453125,
+        "halt_mean": 3.2109375,
+        "halt_mae": 0.7890625,
+        "halt_exact": 0.21875,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.21484375,
+            "control": 1.0,
+            "payload": 0.21484375
+          },
+          {
+            "pair": 0.203125,
+            "control": 1.0,
+            "payload": 0.203125
+          },
+          {
+            "pair": 0.20703125,
+            "control": 1.0,
+            "payload": 0.20703125
+          },
+          {
+            "pair": 0.21484375,
+            "control": 1.0,
+            "payload": 0.21484375
+          },
+          {
+            "pair": 0.21484375,
+            "control": 0.9921875,
+            "payload": 0.21875
+          }
+        ],
+        "repeat": {
+          "pair": 0.203125,
+          "control": 1.0,
+          "payload": 0.203125
+        },
+        "repeat_mean": 4.4140625,
+        "repeat_mae": 0.625
+      },
+      "5": {
+        "natural": {
+          "pair": 0.3984375,
+          "control": 0.828125,
+          "payload": 0.49609375
+        },
+        "oracle": {
+          "pair": 0.45703125,
+          "control": 1.0,
+          "payload": 0.45703125
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.35546875
+        },
+        "trajectory_fidelity": 0.4921875,
+        "halt_mean": 3.15625,
+        "halt_mae": 1.84375,
+        "halt_exact": 0.0078125,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.45703125,
+            "control": 1.0,
+            "payload": 0.45703125
+          },
+          {
+            "pair": 0.4453125,
+            "control": 1.0,
+            "payload": 0.4453125
+          },
+          {
+            "pair": 0.4453125,
+            "control": 1.0,
+            "payload": 0.4453125
+          },
+          {
+            "pair": 0.44921875,
+            "control": 1.0,
+            "payload": 0.44921875
+          },
+          {
+            "pair": 0.44921875,
+            "control": 0.99609375,
+            "payload": 0.44921875
+          }
+        ],
+        "repeat": {
+          "pair": 0.453125,
+          "control": 0.9921875,
+          "payload": 0.4609375
+        },
+        "repeat_mean": 4.41015625,
+        "repeat_mae": 1.58984375
+      }
+    },
+    "3": {
+      "1": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 1.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 2.0,
+        "repeat_mae": 0.0
+      },
+      "2": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 2.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 3.0,
+        "repeat_mae": 0.0
+      },
+      "3": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.47265625
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 3.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 4.0,
+        "repeat_mae": 0.0
+      },
+      "4": {
+        "natural": {
+          "pair": 0.05078125,
+          "control": 0.84375,
+          "payload": 0.05078125
+        },
+        "oracle": {
+          "pair": 0.0546875,
+          "control": 0.96875,
+          "payload": 0.0546875
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.25390625
+        },
+        "trajectory_fidelity": 0.56640625,
+        "halt_mean": 3.13671875,
+        "halt_mae": 0.87109375,
+        "halt_exact": 0.12890625,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.0546875,
+            "control": 0.96875,
+            "payload": 0.0546875
+          },
+          {
+            "pair": 0.08203125,
+            "control": 0.9921875,
+            "payload": 0.08203125
+          },
+          {
+            "pair": 0.0859375,
+            "control": 0.99609375,
+            "payload": 0.0859375
+          },
+          {
+            "pair": 0.08984375,
+            "control": 0.9921875,
+            "payload": 0.08984375
+          },
+          {
+            "pair": 0.08984375,
+            "control": 0.98828125,
+            "payload": 0.08984375
+          }
+        ],
+        "repeat": {
+          "pair": 0.0703125,
+          "control": 0.9765625,
+          "payload": 0.0703125
+        },
+        "repeat_mean": 4.29296875,
+        "repeat_mae": 0.75390625
+      },
+      "5": {
+        "natural": {
+          "pair": 0.4375,
+          "control": 0.83984375,
+          "payload": 0.50390625
+        },
+        "oracle": {
+          "pair": 0.4921875,
+          "control": 0.98046875,
+          "payload": 0.49609375
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.35546875
+        },
+        "trajectory_fidelity": 0.534375011920929,
+        "halt_mean": 3.16015625,
+        "halt_mae": 1.83984375,
+        "halt_exact": 0.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.4921875,
+            "control": 0.98046875,
+            "payload": 0.49609375
+          },
+          {
+            "pair": 0.49609375,
+            "control": 0.98828125,
+            "payload": 0.5
+          },
+          {
+            "pair": 0.46875,
+            "control": 0.984375,
+            "payload": 0.4765625
+          },
+          {
+            "pair": 0.44921875,
+            "control": 0.97265625,
+            "payload": 0.4609375
+          },
+          {
+            "pair": 0.4453125,
+            "control": 0.9765625,
+            "payload": 0.4609375
+          }
+        ],
+        "repeat": {
+          "pair": 0.48046875,
+          "control": 0.95703125,
+          "payload": 0.5
+        },
+        "repeat_mean": 4.31640625,
+        "repeat_mae": 1.69140625
+      }
+    },
+    "4": {
+      "1": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 1.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 2.0,
+        "repeat_mae": 0.0
+      },
+      "2": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 2.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 3.0,
+        "repeat_mae": 0.0
+      },
+      "3": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.47265625
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 3.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 4.0,
+        "repeat_mae": 0.0
+      },
+      "4": {
+        "natural": {
+          "pair": 0.00390625,
+          "control": 0.87109375,
+          "payload": 0.00390625
+        },
+        "oracle": {
+          "pair": 0.0078125,
+          "control": 1.0,
+          "payload": 0.0078125
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.25390625
+        },
+        "trajectory_fidelity": 0.4951171875,
+        "halt_mean": 3.0625,
+        "halt_mae": 0.9375,
+        "halt_exact": 0.06640625,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.0078125,
+            "control": 1.0,
+            "payload": 0.0078125
+          },
+          {
+            "pair": 0.02734375,
+            "control": 1.0,
+            "payload": 0.02734375
+          },
+          {
+            "pair": 0.03515625,
+            "control": 1.0,
+            "payload": 0.03515625
+          },
+          {
+            "pair": 0.0390625,
+            "control": 1.0,
+            "payload": 0.0390625
+          },
+          {
+            "pair": 0.0390625,
+            "control": 1.0,
+            "payload": 0.0390625
+          }
+        ],
+        "repeat": {
+          "pair": 0.015625,
+          "control": 1.0,
+          "payload": 0.015625
+        },
+        "repeat_mean": 4.17578125,
+        "repeat_mae": 0.84765625
+      },
+      "5": {
+        "natural": {
+          "pair": 0.55078125,
+          "control": 0.9453125,
+          "payload": 0.5703125
+        },
+        "oracle": {
+          "pair": 0.578125,
+          "control": 1.0,
+          "payload": 0.578125
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.35546875
+        },
+        "trajectory_fidelity": 0.4945312440395355,
+        "halt_mean": 3.078125,
+        "halt_mae": 1.921875,
+        "halt_exact": 0.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.578125,
+            "control": 1.0,
+            "payload": 0.578125
+          },
+          {
+            "pair": 0.578125,
+            "control": 1.0,
+            "payload": 0.578125
+          },
+          {
+            "pair": 0.57421875,
+            "control": 1.0,
+            "payload": 0.57421875
+          },
+          {
+            "pair": 0.578125,
+            "control": 0.99609375,
+            "payload": 0.58203125
+          },
+          {
+            "pair": 0.578125,
+            "control": 0.99609375,
+            "payload": 0.58203125
+          }
+        ],
+        "repeat": {
+          "pair": 0.5703125,
+          "control": 1.0,
+          "payload": 0.5703125
+        },
+        "repeat_mean": 4.11328125,
+        "repeat_mae": 1.88671875
+      }
+    },
+    "5": {
+      "1": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 1.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 2.0,
+        "repeat_mae": 0.0
+      },
+      "2": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.0
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 2.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 3.0,
+        "repeat_mae": 0.0
+      },
+      "3": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "oracle": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.47265625
+        },
+        "trajectory_fidelity": 1.0,
+        "halt_mean": 3.0,
+        "halt_mae": 0.0,
+        "halt_exact": 1.0,
+        "stability_L_to_L4": [
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          },
+          {
+            "pair": 1.0,
+            "control": 1.0,
+            "payload": 1.0
+          }
+        ],
+        "repeat": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "repeat_mean": 4.0,
+        "repeat_mae": 0.0
+      },
+      "4": {
+        "natural": {
+          "pair": 0.015625,
+          "control": 0.99609375,
+          "payload": 0.015625
+        },
+        "oracle": {
+          "pair": 0.01171875,
+          "control": 1.0,
+          "payload": 0.01171875
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.25390625
+        },
+        "trajectory_fidelity": 0.462890625,
+        "halt_mean": 3.00390625,
+        "halt_mae": 1.00390625,
+        "halt_exact": 0.00390625,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.01171875,
+            "control": 1.0,
+            "payload": 0.01171875
+          },
+          {
+            "pair": 0.01171875,
+            "control": 1.0,
+            "payload": 0.01171875
+          },
+          {
+            "pair": 0.01171875,
+            "control": 1.0,
+            "payload": 0.01171875
+          },
+          {
+            "pair": 0.01171875,
+            "control": 1.0,
+            "payload": 0.01171875
+          },
+          {
+            "pair": 0.01171875,
+            "control": 0.99609375,
+            "payload": 0.01171875
+          }
+        ],
+        "repeat": {
+          "pair": 0.01171875,
+          "control": 1.0,
+          "payload": 0.01171875
+        },
+        "repeat_mean": 4.0078125,
+        "repeat_mae": 0.9921875
+      },
+      "5": {
+        "natural": {
+          "pair": 0.55078125,
+          "control": 0.98828125,
+          "payload": 0.5546875
+        },
+        "oracle": {
+          "pair": 0.546875,
+          "control": 0.99609375,
+          "payload": 0.55078125
+        },
+        "early": {
+          "pair": 0.0,
+          "control": 0.0,
+          "payload": 0.35546875
+        },
+        "trajectory_fidelity": 0.4765625,
+        "halt_mean": 3.00390625,
+        "halt_mae": 1.99609375,
+        "halt_exact": 0.00390625,
+        "stability_L_to_L4": [
+          {
+            "pair": 0.546875,
+            "control": 0.99609375,
+            "payload": 0.55078125
+          },
+          {
+            "pair": 0.546875,
+            "control": 0.99609375,
+            "payload": 0.55078125
+          },
+          {
+            "pair": 0.55078125,
+            "control": 0.99609375,
+            "payload": 0.5546875
+          },
+          {
+            "pair": 0.5546875,
+            "control": 0.9921875,
+            "payload": 0.55859375
+          },
+          {
+            "pair": 0.5546875,
+            "control": 0.9921875,
+            "payload": 0.5546875
+          }
+        ],
+        "repeat": {
+          "pair": 0.55078125,
+          "control": 0.99609375,
+          "payload": 0.5546875
+        },
+        "repeat_mean": 4.00390625,
+        "repeat_mae": 1.99609375
+      }
+    }
+  },
+  "one_step_ao": {
+    "0": {
+      "1": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        }
+      },
+      "2": {
+        "natural": {
+          "pair": 0.9921875,
+          "control": 1.0,
+          "payload": 0.9921875
+        },
+        "early": {
+          "pair": 0.9921875,
+          "control": 1.0,
+          "payload": 0.9921875
+        }
+      },
+      "3": {
+        "natural": {
+          "pair": 0.8515625,
+          "control": 1.0,
+          "payload": 0.8515625
+        },
+        "early": {
+          "pair": 0.8515625,
+          "control": 1.0,
+          "payload": 0.8515625
+        }
+      },
+      "4": {
+        "natural": {
+          "pair": 0.296875,
+          "control": 1.0,
+          "payload": 0.296875
+        },
+        "early": {
+          "pair": 0.296875,
+          "control": 1.0,
+          "payload": 0.296875
+        }
+      },
+      "5": {
+        "natural": {
+          "pair": 0.35546875,
+          "control": 1.0,
+          "payload": 0.35546875
+        },
+        "early": {
+          "pair": 0.35546875,
+          "control": 1.0,
+          "payload": 0.35546875
+        }
+      }
+    },
+    "1": {
+      "1": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        }
+      },
+      "2": {
+        "natural": {
+          "pair": 0.99609375,
+          "control": 1.0,
+          "payload": 0.99609375
+        },
+        "early": {
+          "pair": 0.99609375,
+          "control": 1.0,
+          "payload": 0.99609375
+        }
+      },
+      "3": {
+        "natural": {
+          "pair": 0.9609375,
+          "control": 1.0,
+          "payload": 0.9609375
+        },
+        "early": {
+          "pair": 0.9609375,
+          "control": 1.0,
+          "payload": 0.9609375
+        }
+      },
+      "4": {
+        "natural": {
+          "pair": 0.44140625,
+          "control": 1.0,
+          "payload": 0.44140625
+        },
+        "early": {
+          "pair": 0.44140625,
+          "control": 1.0,
+          "payload": 0.44140625
+        }
+      },
+      "5": {
+        "natural": {
+          "pair": 0.36328125,
+          "control": 0.99609375,
+          "payload": 0.3671875
+        },
+        "early": {
+          "pair": 0.36328125,
+          "control": 0.99609375,
+          "payload": 0.3671875
+        }
+      }
+    },
+    "2": {
+      "1": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        }
+      },
+      "2": {
+        "natural": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        },
+        "early": {
+          "pair": 1.0,
+          "control": 1.0,
+          "payload": 1.0
+        }
+      },
+      "3": {
+        "natural": {
+          "pair": 0.9375,
+          "control": 1.0,
+          "payload": 0.9375
+        },
+        "early": {
+          "pair": 0.9375,
+          "control": 1.0,
+          "payload": 0.9375
+        }
+      },
+      "4": {
+        "natural": {
+          "pair": 0.453125,
+          "control": 1.0,
+          "payload": 0.453125
+        },
+        "early": {
+          "pair": 0.453125,
+          "control": 1.0,
+          "payload": 0.453125
+        }
+      },
+      "5": {
+        "natural": {
+          "pair": 0.33203125,
+          "control": 1.0,
+          "payload": 0.33203125
+        },
+        "early": {
+          "pair": 0.33203125,
+          "control": 1.0,
+          "payload": 0.33203125
+        }
+      }
+    }
+  }
+}
