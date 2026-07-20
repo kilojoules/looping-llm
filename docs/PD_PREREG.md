@@ -72,3 +72,29 @@ so it's a weak metric; the functional-redundancy gap is the cleaner signal, and 
 *because* untied redundantly repeats one mechanism) is undermined. Not proceeding to build SPD on a weakened
 premise without a cleaner premise test (e.g. distill untied→single shared block) or an explicit decision to
 accept the higher null-risk. Reported as a weak/negative premise-check, per the risk register.
+
+---
+
+## Phase 1 result (2026-07-20) — minimal decomposition; P0 falsified in weight-space, P1 partial
+
+Learned soft-mask SPD proved finicky (mask/scale-gaming corrupted C_eff -> switched to an ungameable
+per-input **effective rank** [95%-energy SVD components of the MLP-write] + cross-block **subspace overlap**.
+Honest label: robust SVD proxy, not the full learned SPD.) Depth-4 chase, single seed, one matrix (MLP proj).
+
+- TIED per-input effective rank = **34.3** (one reused block).
+- UNTIED per-block = [24, 25, 16, 4], mean **17.3**, Σ = **69.4**; cross-block write-direction overlap = **0.047**.
+
+**P0 (weight-space): FALSIFIED cleanly.** Untied blocks write in near-orthogonal directions (overlap 0.047)
+= distinct, specialized mechanisms, NOT redundant repetition. Agrees with the weak activation-space P0 from a
+different angle. The naive premise is wrong; both tests say so.
+
+**P1 (description length): PARTIAL, downgraded.** Total dimensionality lower for tied (34, reused) than
+untied (Σ69.4, four distinct), BUT per-step the tied operator is richer (34 vs 17). So recurrence is cheaper
+by **amortizing one richer operator**, not because feedforward redundantly repeats. Caveat: the total "win"
+is partly the trivial 1-vs-4-block count; single seed; one matrix.
+
+**The genuine payoff:** parameter decomposition DISTINGUISHES the recurrent vs feedforward mechanisms
+(different effective ranks; orthogonal untied blocks) where P6's activation probing could NOT (recovery =
+capability, the two looked identical). Weight space revealed structure activation space hid — the escape from
+P6's confound. Modest and single-seed; needs replication (>=5 seeds, all block matrices, the learned SPD done
+properly) + the pre-registered 4-reviewer audit before any firm claim. P2 (halt/step separability) not yet run.
